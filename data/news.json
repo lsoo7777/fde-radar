@@ -1,8 +1,58 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-11-30",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
+    {
+      "title": "Google DeepMind releases Gemini 4 Neon, a frontier agentic model at $3/$15 per million tokens with a 1M-token context",
+      "summary": "Gemini 4 Neon is live in the Gemini API, Gemini for business, Antigravity (Pro/Ultra) and the Gemini app; Google says it scores 61 on the Artificial Analysis Intelligence Index and ranks #1 on Zapier's AutomationBench, with cached input at $0.15 per million tokens.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "date_published": "2026-11-18",
+      "source": "Google",
+      "tag": "models",
+      "why_it_matters_for_FDEs": "A cheaper frontier option for customer agent workloads: add Neon to your evals against GPT-6.2 and Claude, and price long-context jobs with the 95% cached-input discount.",
+      "verified": "2026-11-30"
+    },
+    {
+      "title": "Anthropic moves its Messages API from Python to Rust, using Claude agents checked against live production traffic",
+      "summary": "Anthropic says Claude wrote the first Rust request path in about a week, and production shadowing plus agent-dispatched fixes got it to parity, cutting CPU per request about 70% and median time to first token about 20% with no downtime.",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "date_published": "2026-11-25",
+      "source": "Anthropic",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "A concrete playbook for agent-driven migrations of live customer systems: the hard part is the verifier, so build shadow traffic and diffing before letting agents generate code.",
+      "verified": "2026-11-30"
+    },
+    {
+      "title": "Anthropic prices its IPO at $83 a share and lists on Nasdaq as ANT",
+      "summary": "Anthropic priced 980 million Class A shares at $83.00, with trading on the Nasdaq Global Select Market starting November 19, 2026 under the symbol ANT.",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "date_published": "2026-11-18",
+      "source": "Anthropic",
+      "tag": "industry",
+      "why_it_matters_for_FDEs": "Anthropic now files public disclosures, so enterprise buyers get audited detail on its finances and risks when you pitch Claude-based deployments.",
+      "verified": "2026-11-30"
+    },
+    {
+      "title": "Gemini API adds Tool Retrieval to load tool schemas on demand",
+      "summary": "In preview in the Interactions API, a tool_search tool plus defer_loading: true keeps only tool names and descriptions in context and loads full parameter schemas when the model asks for them.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "date_published": "2026-11-19",
+      "source": "Google",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Agents wired to dozens of customer tools or MCP servers can cut input tokens and keep tool selection accurate without hand-pruning the tool list.",
+      "verified": "2026-11-30"
+    },
+    {
+      "title": "OpenAI explains how the Codex sandbox limits agent file and network access",
+      "summary": "OpenAI details Codex's permission profiles, including the default :workspace profile that allows writes in the repo, keeps .git and .codex read-only, allows broad reads and disables network access, and how it is enforced on macOS, Linux and Windows.",
+      "url": "https://openai.com/index/inside-the-codex-sandbox",
+      "date_published": "2026-11-18",
+      "source": "OpenAI",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "Use it to set customer-approved permission profiles for coding agents; note the default still allows broad reads, so secrets outside the repo can be readable.",
+      "verified": "2026-11-30"
+    },
     {
       "title": "OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol, with Astra's API prices cut 20% and cached input 60%",
       "summary": "OpenAI's new frontier model (Astra) and everyday model (Sol) are live in ChatGPT, Codex and the API as gpt-6.2-astra and gpt-6.2-sol; Astra costs $8/$0.40 cached/$40 per million tokens and OpenAI says it beats GPT-6 Astra on agentic professional work at under a third of the cost per task.",
@@ -12,6 +62,36 @@
       "tag": "models",
       "why_it_matters_for_FDEs": "Re-run your customer evals and cost models on gpt-6.2-sol and gpt-6.2-astra now; OpenAI also notes the models were likelier to omit blockers like a missing file in two tests, so check your agents surface failures explicitly.",
       "verified": "2026-11-18"
+    },
+    {
+      "title": "OpenAI and Cisco open-source Shirudo, a runtime that shields Linux services until patches land",
+      "summary": "Shirudo lets teams test and apply temporary 'shields' that block a vulnerability's behavior on running Linux systems without restarts; in OpenAI's test, a Codex-generated shield blocked an exploit against a live Elasticsearch service.",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "date_published": "2026-11-23",
+      "source": "OpenAI",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "A possible stopgap for customer production systems that can't patch or restart quickly; evaluate it with their security team before relying on it.",
+      "verified": "2026-11-30"
+    },
+    {
+      "title": "Thinking Machines Lab releases Inkling 2 Mini, an open looped MoE model built for local setups",
+      "summary": "Inkling 2 Mini has about 26B total and 3B active parameters, loops its 12 middle layers three times, supports a 1M-token context and image input, and ships with transformers, llama.cpp, MLX and SGLang support.",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "date_published": "2026-11-20",
+      "source": "Hugging Face",
+      "tag": "open-models",
+      "why_it_matters_for_FDEs": "A candidate for on-prem or air-gapped customer deployments where data can't leave the building; test it on their tasks before swapping out a hosted model.",
+      "verified": "2026-11-30"
+    },
+    {
+      "title": "Nvidia's board reinstates Jensen Huang as CEO",
+      "summary": "Nvidia's board voted unanimously to reinstate Jensen Huang as President, CEO and board director effective November 23, 2026, reversing his earlier resignation.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "date_published": "2026-11-23",
+      "source": "NVIDIA",
+      "tag": "industry",
+      "why_it_matters_for_FDEs": "Leadership at the main GPU supplier is settled again, which matters for customer hardware roadmaps and capacity planning.",
+      "verified": "2026-11-30"
     },
     {
       "title": "OpenAI launches ChatGPT for Sales, with a Sales plugin and 30+ partner plugins for CRM and sales tools",
@@ -72,86 +152,6 @@
       "tag": "tools",
       "why_it_matters_for_FDEs": "Lets you put a customer's private or fine-tuned model behind one gateway alongside frontier models, so switching is a model-ID change and observability stays in one place.",
       "verified": "2026-11-17"
-    },
-    {
-      "title": "GitHub lets enterprises require Copilot skills, agents, hooks and MCP servers to come only from approved plugins",
-      "summary": "A new strictPluginOnlyCustomization managed setting blocks standalone user and project customizations for any of five categories (skills, custom agents, hooks, MCP servers, executable extensions), so admins can distribute approved tools through a plugin library instead of disabling them.",
-      "url": "https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from",
-      "date_published": "2026-11-16",
-      "source": "GitHub Changelog",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Gives enterprise customers a governed way to allow MCP servers and agent skills in Copilot; package what you build for them as a plugin so it survives this lockdown.",
-      "verified": "2026-11-17"
-    },
-    {
-      "title": "OpenAI launches ChatGPT Wallet so agents can pay without seeing card details",
-      "summary": "Built with American Express, Mastercard and Visa, ChatGPT Wallet lets agents complete purchases with a security check on every purchase and without access to the real card number, starting with ChatGPT Pro users in the US through dots, plus guidance for businesses on accepting agent payments.",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "date_published": "2026-11-13",
-      "source": "OpenAI News",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Commerce customers now need to make sure bot defenses and fraud rules don't block legitimate agent checkouts; read OpenAI's merchant guidance before agent traffic shows up in their payment flows.",
-      "verified": "2026-11-16"
-    },
-    {
-      "title": "GitHub Copilot will retire Claude Fable 5, Gemini 4 Argon, Grok 4.6, Kimi K3 and others on December 14",
-      "summary": "GitHub is deprecating six models across all Copilot experiences on December 14, 2026, with suggested replacements such as Claude Fable 5.2, Claude Haiku 5.5, Gemini 4 Hydrogen and Gemini 4 Carbon (Kimi K3's replacement is still to be announced).",
-      "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
-      "date_published": "2026-11-13",
-      "source": "GitHub Changelog",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Any customer workflow or integration pinned to these models breaks in four weeks, and orgs that turned off default model enablement must turn on the replacements by hand.",
-      "verified": "2026-11-16"
-    },
-    {
-      "title": "Google DeepMind releases Gemini 4 Hydrogen, a fast agentic model at $1.50/$7.50 per million tokens, plus Orchestrator in Antigravity",
-      "summary": "Hydrogen is Google's new fast model for everyday coding and agent work, scoring 51 on the Artificial Analysis Intelligence Index at its default setting (one point above Argon), with a flat-priced 1 million-token context, four thinking levels, and availability today in the Gemini API, AI Studio, Gemini for business, the Gemini app and Search.",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "date_published": "2026-11-12",
-      "source": "Google DeepMind Blog",
-      "tag": "models",
-      "why_it_matters_for_FDEs": "Customers on Gemini 3.8 Flash have a clear upgrade path (Google reports 2.5x faster tasks and 57% vs 18.2% on Terminal-Bench 4.1), and the Carbon-plans, Hydrogen-executes split is a ready pattern for cutting cost on multi-agent deployments; rerun your own evals before switching.",
-      "verified": "2026-11-13"
-    },
-    {
-      "title": "Fireworks AI breach exposed customer data, including Notion AI chat transcripts",
-      "summary": "Fireworks AI confirmed an attacker got into a development system through its cloud provider and took billing information and some customer datasets; Notion says about 1% of its customers were affected, including Notion AI Insights chat inputs and outputs, and it cut its connection to Fireworks on Nov 3.",
-      "url": "https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/",
-      "date_published": "2026-11-12",
-      "source": "TechCrunch",
-      "tag": "security",
-      "why_it_matters_for_FDEs": "If a customer routes prompts through Fireworks or any inference provider, check what data that provider stores and for how long, and rotate any keys there; this is the second Fireworks incident in two months.",
-      "verified": "2026-11-13"
-    },
-    {
-      "title": "llama.cpp and ggml hit v1.0.0 with a stable, semantically versioned C API",
-      "summary": "The ggml-org team released libllama and ggml v1.0.0 and committed to major-version bumps for any breaking change to the public C API or ABI.",
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "date_published": "2026-11-13",
-      "source": "Hugging Face Blog",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "On-prem and private deployments built on llama.cpp can now pin a major version and upgrade without surprise API breaks, which makes local inference easier to support for customers.",
-      "verified": "2026-11-16"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang resigns after 33 years; CFO Colette Kress is interim CEO",
-      "summary": "Nvidia's board said Huang resigned as president, CEO and director effective immediately after reports of affairs, including one with an alleged Chinese spy, and CFO Colette Kress is leading the company while it searches for a successor, with earnings due Tuesday.",
-      "url": "https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/",
-      "date_published": "2026-11-12",
-      "source": "TechCrunch",
-      "tag": "industry",
-      "why_it_matters_for_FDEs": "Nothing changes in your stack today, but watch Tuesday's earnings call for any shift in GPU supply, pricing or Nvidia's open-model and software commitments before you lock customer infrastructure plans.",
-      "verified": "2026-11-13"
-    },
-    {
-      "title": "Anthropic releases Claude Fable 5.2 to everyone, with Mythos 5.2 gated to verified cyber and life-sciences orgs",
-      "summary": "Fable 5.2 and Mythos 5.2 are the same model with different safeguards; Fable 5.2 is out now on the Claude Platform, AWS, Google Cloud and Azure as claude-fable-5-2 at $8/$40 per million tokens, up to 30% faster than 5.1, with an optional fast mode at $16/$80.",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "date_published": "2026-11-09",
-      "source": "Anthropic News",
-      "tag": "lab",
-      "why_it_matters_for_FDEs": "Anthropic's top model is now cheaper and on every major cloud, so re-run your customer evals and cost estimates on claude-fable-5-2, and route security or biomedical customers to the Verification Programs if they need Mythos.",
-      "verified": "2026-11-10"
     }
   ]
 }
