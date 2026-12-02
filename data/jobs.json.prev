@@ -127,6 +127,13 @@
  },
  {
   "co": "databricks",
+  "title": "Deployment Strategist, FDE",
+  "loc": "Tokyo, Japan",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8922947002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
   "title": "Deployment Strategist",
   "loc": "Amsterdam, Netherlands",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8960960002",
@@ -134,7 +141,7 @@
  },
  {
   "co": "databricks",
-  "title": "Staff Forward Deployment Strategist",
+  "title": "Staff Deployment Strategist",
   "loc": "Paris, France",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8960967002",
   "status": "open"
@@ -186,13 +193,6 @@
   "title": "Senior Manager, AI Forward Deployed Engineering",
   "loc": "Paris, France",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8948900002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Senior Manager, AI Forward Deployed Engineering",
-  "loc": "Munich, Germany",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8948870002",
   "status": "open"
  },
  {
@@ -295,6 +295,13 @@
  },
  {
   "co": "samsara",
+  "title": "Enterprise Sales Engineer - TOLA",
+  "loc": "Remote - OK; Remote - TX",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/7985041",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
   "title": "Manager, Mid-Market Sales Engineering-Mexico",
   "loc": "Remote - Mexico",
   "url": "https://job-boards.greenhouse.io/samsara/jobs/8386022",
@@ -354,13 +361,6 @@
   "title": "Enterprise Sales Engineer - Public Sector - West",
   "loc": "Remote - US",
   "url": "https://job-boards.greenhouse.io/samsara/jobs/8353150",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Sales Engineering Manager Select - UK&I",
-  "loc": "London, England, United Kingdom",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8336436",
   "status": "open"
  },
  {
@@ -813,6 +813,13 @@
  },
  {
   "co": "modal",
+  "title": "Forward Deployed Engineer - ML",
+  "loc": "Stockholm",
+  "url": "https://jobs.ashbyhq.com/modal/0d9c249b-f305-4b0e-b325-3242ac7274e7",
+  "status": "open"
+ },
+ {
+  "co": "modal",
   "title": "Forward Deployed Engineer - ML (London)",
   "loc": "London",
   "url": "https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6",
@@ -973,76 +980,6 @@
   "status": "open"
  },
  {
-  "co": "cursor",
-  "title": "Regional Director, Forward Deployed Engineering - Financial Services",
-  "loc": "New York, NY",
-  "url": "https://jobs.ashbyhq.com/cursor/9f5d7596-501a-4934-9a25-daba53412e95",
-  "status": "open"
- },
- {
-  "co": "cursor",
-  "title": "Forward Deployed Engineering Partner Program Lead",
-  "loc": "San Francisco, CA",
-  "url": "https://jobs.ashbyhq.com/cursor/62dbe8b8-74d9-464e-b6f0-5370d79332bd",
-  "status": "open"
- },
- {
-  "co": "cursor",
-  "title": "Regional Director, Forward Deployed Engineering - Public Sector",
-  "loc": "Washington, D.C.",
-  "url": "https://jobs.ashbyhq.com/cursor/0473120a-7dd7-4604-b5f6-0b834cc6e782",
-  "status": "open"
- },
- {
-  "co": "cursor",
-  "title": "Forward Deployed Engineer, Western Europe",
-  "loc": "London",
-  "url": "https://jobs.ashbyhq.com/cursor/c4afc6fd-b8c8-413f-9010-0000323304aa",
-  "status": "open"
- },
- {
-  "co": "cursor",
-  "title": "Forward Deployed Engineer - India",
-  "loc": "Bengaluru",
-  "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
-  "status": "open"
- },
- {
-  "co": "cursor",
-  "title": "Forward Deployed Engineer - Japan",
-  "loc": "Japan",
-  "url": "https://jobs.ashbyhq.com/cursor/7678325b-cd6c-4cf6-97af-26ba37e615ab",
-  "status": "open"
- },
- {
-  "co": "cursor",
-  "title": "Forward Deployed Engineer (Australia/Singapore)",
-  "loc": "Australia",
-  "url": "https://jobs.ashbyhq.com/cursor/44264403-5674-40b7-8b8d-e60b0a86e9ec",
-  "status": "open"
- },
- {
-  "co": "cursor",
-  "title": "Forward Deployed Engineer",
-  "loc": "San Francisco, CA",
-  "url": "https://jobs.ashbyhq.com/cursor/34cecd0c-c392-4454-8ef5-261310541011",
-  "status": "open"
- },
- {
-  "co": "cursor",
-  "title": "Regional Director, Forward Deployed Engineering (Singapore)",
-  "loc": "Singapore",
-  "url": "https://jobs.ashbyhq.com/cursor/c30b1b69-518a-4fdd-a316-667380bcd608",
-  "status": "open"
- },
- {
-  "co": "cursor",
-  "title": "Forward Deployed Strategist",
-  "loc": "London",
-  "url": "https://jobs.ashbyhq.com/cursor/9b897011-11bc-4d8f-beb4-d2155d36e941",
-  "status": "open"
- },
- {
   "co": "replit",
   "title": "Forward Deployed Engineer (UK)",
   "loc": "London Office",
@@ -1159,6 +1096,76 @@
   "title": "Staff Forward Deployed Engineer",
   "loc": "London",
   "url": "https://jobs.ashbyhq.com/lovable/7fe39289-1f7f-47d4-8002-d3aeeaaaabc6",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Regional Director, Forward Deployed Engineering - Financial Services",
+  "loc": "New York, NY",
+  "url": "https://jobs.ashbyhq.com/cursor/9f5d7596-501a-4934-9a25-daba53412e95",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Forward Deployed Engineering Partner Program Lead",
+  "loc": "San Francisco, CA",
+  "url": "https://jobs.ashbyhq.com/cursor/62dbe8b8-74d9-464e-b6f0-5370d79332bd",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Regional Director, Forward Deployed Engineering - Public Sector",
+  "loc": "Washington, D.C.",
+  "url": "https://jobs.ashbyhq.com/cursor/0473120a-7dd7-4604-b5f6-0b834cc6e782",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Forward Deployed Engineer, Western Europe",
+  "loc": "London",
+  "url": "https://jobs.ashbyhq.com/cursor/c4afc6fd-b8c8-413f-9010-0000323304aa",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Forward Deployed Engineer - India",
+  "loc": "Bengaluru",
+  "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Forward Deployed Engineer - Japan",
+  "loc": "Japan",
+  "url": "https://jobs.ashbyhq.com/cursor/7678325b-cd6c-4cf6-97af-26ba37e615ab",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Forward Deployed Engineer (Australia/Singapore)",
+  "loc": "Australia",
+  "url": "https://jobs.ashbyhq.com/cursor/44264403-5674-40b7-8b8d-e60b0a86e9ec",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Forward Deployed Engineer",
+  "loc": "San Francisco, CA",
+  "url": "https://jobs.ashbyhq.com/cursor/34cecd0c-c392-4454-8ef5-261310541011",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Regional Director, Forward Deployed Engineering (Singapore)",
+  "loc": "Singapore",
+  "url": "https://jobs.ashbyhq.com/cursor/c30b1b69-518a-4fdd-a316-667380bcd608",
+  "status": "open"
+ },
+ {
+  "co": "cursor",
+  "title": "Forward Deployed Strategist",
+  "loc": "London",
+  "url": "https://jobs.ashbyhq.com/cursor/9b897011-11bc-4d8f-beb4-d2155d36e941",
   "status": "open"
  }
 ]

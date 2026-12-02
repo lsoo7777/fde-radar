@@ -1,277 +1,277 @@
 [
  {
   "repo": "langchain-ai/langgraph",
-  "stars": 45651,
+  "stars": 45705,
   "description": "Build resilient agents.",
   "url": "https://github.com/langchain-ai/langgraph",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "crewAIInc/crewAI",
-  "stars": 61403,
+  "stars": 61431,
   "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
   "url": "https://github.com/crewAIInc/crewAI",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "microsoft/autogen",
-  "stars": 61963,
+  "stars": 61965,
   "description": "A programming framework for agentic AI",
   "url": "https://github.com/microsoft/autogen",
   "pushed": "2026-11-12",
   "archived": true,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "openai/openai-agents-python",
-  "stars": 30969,
+  "stars": 30982,
   "description": "A lightweight, powerful framework for multi-agent workflows",
   "url": "https://github.com/openai/openai-agents-python",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "modelcontextprotocol/servers",
-  "stars": 92413,
+  "stars": 92437,
   "description": "Model Context Protocol Reference Servers",
   "url": "https://github.com/modelcontextprotocol/servers",
   "pushed": "2026-11-30",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "modelcontextprotocol/python-sdk",
-  "stars": 25025,
+  "stars": 25036,
   "description": "The official Python SDK for Model Context Protocol servers and clients",
   "url": "https://github.com/modelcontextprotocol/python-sdk",
-  "pushed": "2026-11-17",
+  "pushed": "2026-12-01",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "anthropics/claude-cookbooks",
-  "stars": 55493,
+  "stars": 55548,
   "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
   "url": "https://github.com/anthropics/claude-cookbooks",
   "pushed": "2026-11-20",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "openai/openai-cookbook",
-  "stars": 77589,
+  "stars": 77601,
   "description": "Examples and guides for using the OpenAI API",
   "url": "https://github.com/openai/openai-cookbook",
   "pushed": "2026-12-01",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "vercel/ai",
-  "stars": 28312,
+  "stars": 28331,
   "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
   "url": "https://github.com/vercel/ai",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "vercel/chatbot",
-  "stars": 21083,
+  "stars": 21086,
   "description": "A full-featured, hackable Next.js AI chatbot built by Vercel",
   "url": "https://github.com/vercel/chatbot",
   "pushed": "2026-11-03",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "promptfoo/promptfoo",
-  "stars": 27890,
+  "stars": 27925,
   "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
   "url": "https://github.com/promptfoo/promptfoo",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "confident-ai/deepeval",
-  "stars": 19794,
+  "stars": 19838,
   "description": "The LLM Evaluation Framework",
   "url": "https://github.com/confident-ai/deepeval",
   "pushed": "2026-12-01",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "vibrantlabsai/ragas",
-  "stars": 16490,
+  "stars": 16501,
   "description": "Supercharge Your LLM Application Evaluations 🚀",
   "url": "https://github.com/vibrantlabsai/ragas",
   "pushed": "2026-11-14",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "langfuse/langfuse",
-  "stars": 38049,
+  "stars": 38106,
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
   "url": "https://github.com/langfuse/langfuse",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "run-llama/llama_index",
-  "stars": 53092,
+  "stars": 53105,
   "description": "LlamaIndex is the document processing platform for AI",
   "url": "https://github.com/run-llama/llama_index",
   "pushed": "2026-12-01",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "pydantic/pydantic-ai",
-  "stars": 21481,
+  "stars": 21503,
   "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
   "url": "https://github.com/pydantic/pydantic-ai",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "vercel/next.js",
-  "stars": 143880,
+  "stars": 143910,
   "description": "The React Framework",
   "url": "https://github.com/vercel/next.js",
   "group": "Indie starter",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "shadcn-ui/ui",
-  "stars": 129625,
+  "stars": 129752,
   "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
   "url": "https://github.com/shadcn-ui/ui",
   "group": "Indie starter",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "t3-oss/create-t3-app",
-  "stars": 29251,
+  "stars": 29253,
   "description": "The best way to start a full-stack, typesafe Next.js app ",
   "url": "https://github.com/t3-oss/create-t3-app",
   "group": "Indie starter",
   "pushed": "2025-12-13",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "supabase/supabase",
-  "stars": 115710,
+  "stars": 115754,
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
   "url": "https://github.com/supabase/supabase",
   "group": "Indie starter",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "ollama/ollama",
-  "stars": 188712,
+  "stars": 188827,
   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
   "url": "https://github.com/ollama/ollama",
   "group": "Indie starter",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "ggml-org/llama.cpp",
-  "stars": 136879,
+  "stars": 137004,
   "description": "LLM inference in C/C++",
   "url": "https://github.com/ggml-org/llama.cpp",
   "group": "Indie starter",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "open-webui/open-webui",
-  "stars": 159950,
+  "stars": 160039,
   "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
   "url": "https://github.com/open-webui/open-webui",
   "group": "Indie starter",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "simonw/llm",
-  "stars": 12875,
+  "stars": 12883,
   "description": "Access large language models from the command-line",
   "url": "https://github.com/simonw/llm",
   "group": "Indie starter",
   "pushed": "2026-11-25",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "Aider-AI/aider",
-  "stars": 50331,
+  "stars": 50337,
   "description": "aider is AI pair programming in your terminal",
   "url": "https://github.com/Aider-AI/aider",
   "group": "Indie starter",
   "pushed": "2026-05-22",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "openai/codex",
-  "stars": 136970,
+  "stars": 137078,
   "description": "Lightweight coding agent that runs in your terminal",
   "url": "https://github.com/openai/codex",
   "group": "Indie starter",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "anthropics/claude-code",
-  "stars": 157709,
+  "stars": 157853,
   "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
   "url": "https://github.com/anthropics/claude-code",
   "group": "Indie starter",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "BerriAI/litellm",
-  "stars": 64246,
+  "stars": 64318,
   "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
   "url": "https://github.com/BerriAI/litellm",
   "group": "Agents & infra",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "browser-use/browser-use",
-  "stars": 122470,
+  "stars": 122541,
   "description": "Browser Use: open source browser agent infrastructure",
   "url": "https://github.com/browser-use/browser-use",
   "group": "Agents & infra",
-  "pushed": "2026-11-30",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "microsoft/playwright-mcp",
@@ -285,155 +285,155 @@
  },
  {
   "repo": "n8n-io/n8n",
-  "stars": 212709,
+  "stars": 212827,
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
   "url": "https://github.com/n8n-io/n8n",
   "group": "Agents & infra",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "langgenius/dify",
-  "stars": 162216,
+  "stars": 162284,
   "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
   "url": "https://github.com/langgenius/dify",
   "group": "Agents & infra",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "mastra-ai/mastra",
-  "stars": 29936,
+  "stars": 29964,
   "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
   "url": "https://github.com/mastra-ai/mastra",
   "group": "Agents & infra",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "stanfordnlp/dspy",
-  "stars": 39329,
+  "stars": 39344,
   "description": "DSPy: The framework for programming—not prompting—language models",
   "url": "https://github.com/stanfordnlp/dspy",
   "group": "Agents & infra",
-  "pushed": "2026-11-29",
+  "pushed": "2026-12-01",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "huggingface/smolagents",
-  "stars": 30612,
+  "stars": 30629,
   "description": "🤗 smolagents: a barebones library for agents that think in code.",
   "url": "https://github.com/huggingface/smolagents",
   "group": "Agents & infra",
-  "pushed": "2026-11-30",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "google/adk-python",
-  "stars": 22464,
+  "stars": 22478,
   "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
   "url": "https://github.com/google/adk-python",
   "group": "Agents & infra",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "Arize-ai/phoenix",
-  "stars": 12506,
+  "stars": 12521,
   "description": "AI Observability & Evaluation",
   "url": "https://github.com/Arize-ai/phoenix",
   "group": "Agents & infra",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "firecrawl/firecrawl",
-  "stars": 214113,
+  "stars": 214925,
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
   "url": "https://github.com/firecrawl/firecrawl",
   "group": "Agents & infra",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "unclecode/crawl4ai",
-  "stars": 88257,
+  "stars": 88367,
   "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
   "url": "https://github.com/unclecode/crawl4ai",
   "group": "Agents & infra",
   "pushed": "2026-11-30",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "mem0ai/mem0",
-  "stars": 69844,
+  "stars": 69926,
   "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
   "url": "https://github.com/mem0ai/mem0",
   "group": "Agents & infra",
   "pushed": "2026-11-27",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "livekit/agents",
-  "stars": 15426,
+  "stars": 15438,
   "description": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
   "url": "https://github.com/livekit/agents",
   "group": "Agents & infra",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "pipecat-ai/pipecat",
-  "stars": 17554,
+  "stars": 17564,
   "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
   "url": "https://github.com/pipecat-ai/pipecat",
   "group": "Agents & infra",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-02"
  },
  {
   "repo": "anomalyco/opencode",
-  "stars": 230385,
+  "stars": 230573,
   "description": "The open source coding agent.",
   "oneliner": "The open source coding agent.",
   "url": "https://github.com/anomalyco/opencode",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "license": "MIT",
   "anchor": "opencode",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false
  },
  {
   "repo": "ChromeDevTools/chrome-devtools-mcp",
-  "stars": 60047,
+  "stars": 60161,
   "description": "Chrome DevTools for coding agents",
   "oneliner": "Lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. MCP server and CLI.",
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "license": "Apache-2.0",
   "anchor": "chrome-devtools-mcp",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false
  },
  {
   "repo": "anthropics/financial-services",
-  "stars": 41617,
+  "stars": 41644,
   "description": "Reference agents, skills and data connectors for common financial-services workflows: investment banking, equity research, private equity and wealth management.",
   "oneliner": "Reference agents, skills and data connectors for common financial-services workflows: investment banking, equity research, private equity and wealth management.",
   "url": "https://github.com/anthropics/financial-services",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "license": "Apache-2.0",
   "anchor": "financial-services",
   "pushed": "2026-11-30",
@@ -441,14 +441,14 @@
  },
  {
   "repo": "yetone/magpie",
-  "stars": 44105,
+  "stars": 44732,
   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
   "oneliner": "Every agent's model in one place: one local gateway serves Claude Code, Codex, Gemini CLI and more on the model you choose, and moves to the next account when a quota runs out.",
   "url": "https://github.com/yetone/magpie",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "license": "MIT",
   "anchor": "magpie",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-02",
   "archived": false
  }
 ]
