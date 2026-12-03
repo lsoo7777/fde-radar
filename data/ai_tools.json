@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "rules": [
   "'Our pick' = our judgment, labeled as such",
   "Stars come from repos.json at build time, shown with the build date",
@@ -26,12 +26,12 @@
     "github": "https://github.com/anthropics/claude-code",
     "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
     "why": "Our pick: runs in the terminal and reads skills from ~/.claude/skills, so our kit skills work in it directly.",
-    "stars": 157853,
+    "stars": 157962,
     "repo": "anthropics/claude-code",
     "free": "no",
     "free_src": "https://claude.com/product/claude-code",
-    "checked": "2026-12-02",
-    "pushed": "2026-12-02",
+    "checked": "2026-12-03",
+    "pushed": "2026-12-03",
     "archived": false,
     "license": null
    },
@@ -41,9 +41,9 @@
      "url": "https://github.com/openai/codex",
      "repo": "openai/codex",
      "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
-     "checked": "2026-12-02",
-     "stars": 137078,
-     "pushed": "2026-12-02",
+     "checked": "2026-12-03",
+     "stars": 137209,
+     "pushed": "2026-12-03",
      "archived": false,
      "license": "Apache-2.0"
     },
@@ -52,8 +52,8 @@
      "url": "https://github.com/Aider-AI/aider",
      "repo": "Aider-AI/aider",
      "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
-     "checked": "2026-12-02",
-     "stars": 50337,
+     "checked": "2026-12-03",
+     "stars": 50344,
      "pushed": "2026-05-22",
      "archived": false,
      "license": "Apache-2.0"
@@ -70,10 +70,10 @@
     "github": "https://github.com/promptfoo/promptfoo",
     "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
     "why": "Our pick: open source, runs locally from a config file, no account needed to try it.",
-    "stars": 27925,
+    "stars": 27963,
     "repo": "promptfoo/promptfoo",
-    "checked": "2026-12-02",
-    "pushed": "2026-12-02",
+    "checked": "2026-12-03",
+    "pushed": "2026-12-03",
     "archived": false,
     "license": "MIT"
    },
@@ -83,12 +83,12 @@
     "github": "https://github.com/langfuse/langfuse",
     "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
     "why": "Our pick: open-source tracing plus evals you can self-host when customer data can't leave their cloud.",
-    "stars": 38106,
+    "stars": 38164,
     "repo": "langfuse/langfuse",
     "free": "yes",
     "free_src": "https://langfuse.com/pricing",
-    "checked": "2026-12-02",
-    "pushed": "2026-12-02",
+    "checked": "2026-12-03",
+    "pushed": "2026-12-03",
     "archived": false,
     "license": "NOASSERTION"
    },
@@ -106,9 +106,9 @@
      "url": "https://github.com/confident-ai/deepeval",
      "repo": "confident-ai/deepeval",
      "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
-     "checked": "2026-12-02",
-     "stars": 19838,
-     "pushed": "2026-12-01",
+     "checked": "2026-12-03",
+     "stars": 19869,
+     "pushed": "2026-12-02",
      "archived": false,
      "license": "Apache-2.0"
     },
@@ -117,9 +117,9 @@
      "url": "https://github.com/Arize-ai/phoenix",
      "repo": "Arize-ai/phoenix",
      "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
-     "checked": "2026-12-02",
-     "stars": 12521,
-     "pushed": "2026-12-02",
+     "checked": "2026-12-03",
+     "stars": 12527,
+     "pushed": "2026-12-03",
      "archived": false,
      "license": "NOASSERTION"
     }
@@ -144,10 +144,10 @@
     "github": "https://github.com/vercel/ai",
     "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
     "why": "Our pick: a quick way to stand up a working AI app for a POC in TypeScript.",
-    "stars": 28331,
+    "stars": 28348,
     "repo": "vercel/ai",
-    "checked": "2026-12-02",
-    "pushed": "2026-12-02",
+    "checked": "2026-12-03",
+    "pushed": "2026-12-03",
     "archived": false,
     "license": "NOASSERTION"
    },
@@ -163,9 +163,9 @@
      "url": "https://github.com/langgenius/dify",
      "repo": "langgenius/dify",
      "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
-     "checked": "2026-12-02",
-     "stars": 162284,
-     "pushed": "2026-12-02",
+     "checked": "2026-12-03",
+     "stars": 162355,
+     "pushed": "2026-12-03",
      "archived": false,
      "license": "NOASSERTION"
     }
@@ -222,12 +222,12 @@
     "github": "https://github.com/firecrawl/firecrawl",
     "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
     "why": "Our pick: turns company sites into clean text an agent can research from.",
-    "stars": 214925,
+    "stars": 215840,
     "repo": "firecrawl/firecrawl",
     "free": "yes",
     "free_src": "https://www.firecrawl.dev/pricing",
-    "checked": "2026-12-02",
-    "pushed": "2026-12-02",
+    "checked": "2026-12-03",
+    "pushed": "2026-12-03",
     "archived": false,
     "license": "AGPL-3.0"
    },
@@ -237,9 +237,9 @@
      "url": "https://github.com/browser-use/browser-use",
      "repo": "browser-use/browser-use",
      "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
-     "checked": "2026-12-02",
-     "stars": 122541,
-     "pushed": "2026-12-02",
+     "checked": "2026-12-03",
+     "stars": 122656,
+     "pushed": "2026-12-03",
      "archived": false,
      "license": "MIT"
     },
@@ -248,8 +248,8 @@
      "url": "https://github.com/unclecode/crawl4ai",
      "repo": "unclecode/crawl4ai",
      "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
-     "checked": "2026-12-02",
-     "stars": 88367,
+     "checked": "2026-12-03",
+     "stars": 88433,
      "pushed": "2026-11-30",
      "archived": false,
      "license": "Apache-2.0"
@@ -275,10 +275,10 @@
     "github": "https://github.com/n8n-io/n8n",
     "stars_source": "GitHub API (ai_tools_refresh.py, daily with the 7 AM refresh)",
     "why": "Our pick: self-hostable with AI agent nodes, so it fits customers who keep data in-house.",
-    "stars": 212827,
+    "stars": 212965,
     "repo": "n8n-io/n8n",
-    "checked": "2026-12-02",
-    "pushed": "2026-12-02",
+    "checked": "2026-12-03",
+    "pushed": "2026-12-03",
     "archived": false,
     "license": "NOASSERTION"
    },
@@ -346,7 +346,7 @@
    "category": "evals/observability",
    "summary": "Workspace to annotate agent plans and review agent code; this release is mostly an Inbox update (bulk archive/snooze, combine threads, tag filters, JetBrains open-in) plus off-by-default scheduled routines.",
    "source": "2026-11-16.json",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "name": "Tencent LoopForge v0.3.8",
@@ -355,7 +355,7 @@
    "category": "workflow automation",
    "summary": "Self-hosted workflows for coding-agent delivery: orchestrates CodeBuddy, Codex and Claude Code with scripts and human approval gates, installed via ./start.sh with a pinned GHCR image.",
    "source": "2026-11-16.json",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "name": "AG-UI release 2026-11-12 (@ag-ui/claude-agent-sdk 0.0.9)",
@@ -364,7 +364,7 @@
    "category": "demo/POC",
    "summary": "Agent-User Interaction Protocol for wiring agents into frontend apps; this release publishes @ag-ui/claude-agent-sdk 0.0.9 among other packages.",
    "source": "2026-11-16.json",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "name": "Chrome DevTools MCP v1.13.0",
@@ -373,57 +373,65 @@
    "category": "coding agents",
    "summary": "Chrome DevTools for coding agents adds logpoints, page-scoped network mocks and upstream network mock responses.",
    "source": "2026-11-16.json",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   }
  ],
  "gh_releases": [
+  {
+   "name": "Claude Code v2.1.335",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+   "date": "2026-12-03",
+   "category": "Coding agents",
+   "source": "GitHub releases API",
+   "checked": "2026-12-03"
+  },
+  {
+   "name": "n8n stable",
+   "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+   "date": "2026-12-03",
+   "category": "Workflow automation",
+   "source": "GitHub releases API",
+   "checked": "2026-12-03"
+  },
   {
    "name": "OpenAI Codex CLI 0.173.0",
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
    "date": "2026-12-02",
    "category": "Coding agents",
    "source": "GitHub releases API",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
-   "name": "n8n v2",
-   "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+   "name": "promptfoo 0.127.0",
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
    "date": "2026-12-02",
-   "category": "Workflow automation",
-   "source": "GitHub releases API",
-   "checked": "2026-12-02"
-  },
-  {
-   "name": "Claude Code v2.1.334",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-   "date": "2026-12-01",
-   "category": "Coding agents",
-   "source": "GitHub releases API",
-   "checked": "2026-12-02"
-  },
-  {
-   "name": "Langfuse v4.91.0",
-   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.91.0",
-   "date": "2026-12-01",
    "category": "Evals and observability",
    "source": "GitHub releases API",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
-   "name": "Vercel AI SDK ai@7.0.187",
-   "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.187",
-   "date": "2026-12-01",
+   "name": "Langfuse v4.92.0",
+   "url": "https://github.com/langfuse/langfuse/releases/tag/v4.92.0",
+   "date": "2026-12-02",
+   "category": "Evals and observability",
+   "source": "GitHub releases API",
+   "checked": "2026-12-03"
+  },
+  {
+   "name": "Vercel AI SDK ai@7.0.188",
+   "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.188",
+   "date": "2026-12-02",
    "category": "Demo and POC building",
    "source": "GitHub releases API",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
-   "name": "browser-use browser-use 1.0.10",
-   "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.10",
-   "date": "2026-11-30",
+   "name": "browser-use 1.0.11",
+   "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11",
+   "date": "2026-12-02",
    "category": "Research and prospecting",
    "source": "GitHub releases API",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "name": "Arize Phoenix arize-phoenix: v22.1.0",
@@ -431,7 +439,7 @@
    "date": "2026-11-26",
    "category": "Evals and observability",
    "source": "GitHub releases API",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "name": "Crawl4AI Release v0.9.6",
@@ -439,15 +447,7 @@
    "date": "2026-11-20",
    "category": "Research and prospecting",
    "source": "GitHub releases API",
-   "checked": "2026-12-02"
-  },
-  {
-   "name": "promptfoo 0.126.0",
-   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.126.0",
-   "date": "2026-11-18",
-   "category": "Evals and observability",
-   "source": "GitHub releases API",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   {
    "name": "Dify v1.20.0",
@@ -455,7 +455,7 @@
    "date": "2026-11-18",
    "category": "Demo and POC building",
    "source": "GitHub releases API",
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   }
  ],
  "source": "Chief AI Officer, guides/ai-tools-draft.json (2026-10-19), merged with GitHub API signals"

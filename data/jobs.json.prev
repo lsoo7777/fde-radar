@@ -1,6 +1,13 @@
 [
  {
   "co": "anthropic",
+  "title": "Staff Forward Deployed Engineer, Life Sciences",
+  "loc": "San Francisco, CA | New York City, NY",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008",
+  "status": "open"
+ },
+ {
+  "co": "anthropic",
   "title": "Manager, Forward Deployed Engineering",
   "loc": "Paris, France",
   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
@@ -78,13 +85,6 @@
  },
  {
   "co": "scaleai",
-  "title": "Senior Full-Stack Software Engineer, (Forward deployed), GPS",
-  "loc": "Riyadh, Saudi Arabia",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4732394005",
-  "status": "open"
- },
- {
-  "co": "scaleai",
   "title": "Forward Deployed Product Manager, Public Sector",
   "loc": "New York, NY; Washington, DC",
   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4713648005",
@@ -126,10 +126,45 @@
   "status": "open"
  },
  {
+  "co": "scaleai",
+  "title": "Solutions Engineer (Clearance Required)",
+  "loc": "Washington, DC",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4663481005",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Sr. Technical Program Manager, FDE",
+  "loc": "USCA",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8950954002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Sr. Technical Program Manager, FDE",
+  "loc": "USCA",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8950952002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Senior Engagement Manager, Forward Deployed Engineering",
+  "loc": "Amsterdam, Netherlands",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8910866002",
+  "status": "open"
+ },
+ {
   "co": "databricks",
   "title": "Deployment Strategist, FDE",
   "loc": "Tokyo, Japan",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8922947002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Sr. Solutions Engineer (Pre-sales) - Digital Native Business (DNB)",
+  "loc": "Tokyo, Japan",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8785041002",
   "status": "open"
  },
  {
@@ -168,34 +203,6 @@
   "status": "open"
  },
  {
-  "co": "databricks",
-  "title": "Forward Deployed Program Lead",
-  "loc": "New York City, New York; San Francisco, California",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8913000002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Sr. Staff Forward Deployed Engineer",
-  "loc": "Remote - Washington D.C.; Washington, D.C.",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8951023002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Sr. Solutions Engineer",
-  "loc": "Toronto, Canada",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8906869002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Senior Manager, AI Forward Deployed Engineering",
-  "loc": "Paris, France",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8948900002",
-  "status": "open"
- },
- {
   "co": "vercel",
   "title": "Partner Solutions Engineer",
   "loc": "Hybrid - San Francisco",
@@ -219,7 +226,14 @@
  {
   "co": "gleanwork",
   "title": "Strategic Solutions Engineer, West",
-  "loc": "Mountain View, CA; San Francisco Bay Area",
+  "loc": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005",
+  "status": "open"
+ },
+ {
+  "co": "gleanwork",
+  "title": "Strategic Solutions Engineer, West",
+  "loc": "Mountain View, CA; San Francisco, CA",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005",
   "status": "open"
  },
@@ -280,13 +294,6 @@
   "status": "open"
  },
  {
-  "co": "gleanwork",
-  "title": "Partner Solutions Engineer",
-  "loc": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4729343005",
-  "status": "open"
- },
- {
   "co": "figma",
   "title": "Forward Deployed Engineer",
   "loc": "San Francisco, CA • New York, NY • United States",
@@ -337,13 +344,6 @@
  },
  {
   "co": "samsara",
-  "title": "Associate Sales Engineer, SE Desk- Mexico",
-  "loc": "Remote - Mexico",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8353148",
-  "status": "open"
- },
- {
-  "co": "samsara",
   "title": "Senior Sales Engineer, DACH",
   "loc": "Remote - Germany",
   "url": "https://job-boards.greenhouse.io/samsara/jobs/8359152",
@@ -361,6 +361,13 @@
   "title": "Enterprise Sales Engineer - Public Sector - West",
   "loc": "Remote - US",
   "url": "https://job-boards.greenhouse.io/samsara/jobs/8353150",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Sales Engineering Manager Select - UK&I",
+  "loc": "London, England, United Kingdom",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8336436",
   "status": "open"
  },
  {
@@ -645,6 +652,13 @@
  },
  {
   "co": "sierra",
+  "title": "Sales Engineering Manager",
+  "loc": "San Francisco, CA",
+  "url": "https://jobs.ashbyhq.com/Sierra/684fe45e-e8ab-40bc-8faa-c291646a48bb",
+  "status": "open"
+ },
+ {
+  "co": "sierra",
   "title": "Enterprise Sales Engineer - Majors, Healthcare",
   "loc": "San Francisco, CA",
   "url": "https://jobs.ashbyhq.com/Sierra/19d700ac-5624-42fc-ab2b-868c9a23c4ea",
@@ -704,13 +718,6 @@
   "title": "Enterprise Sales Engineer - Majors, Consumer Business Services",
   "loc": "San Francisco, CA",
   "url": "https://jobs.ashbyhq.com/Sierra/245f2cf8-84a5-4a33-9193-e0139f88e0f2",
-  "status": "open"
- },
- {
-  "co": "sierra",
-  "title": "Enterprise Sales Engineer, Consumer Business Services",
-  "loc": "San Francisco, CA",
-  "url": "https://jobs.ashbyhq.com/Sierra/6c09a95b-8569-4f75-989f-5838ed633718",
   "status": "open"
  },
  {
@@ -872,13 +879,6 @@
   "title": "Forward Deployed Engineer, Agentic Platform",
   "loc": "United States",
   "url": "https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9",
-  "status": "open"
- },
- {
-  "co": "cohere",
-  "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
-  "loc": "Ottawa",
-  "url": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0",
   "status": "open"
  },
  {
