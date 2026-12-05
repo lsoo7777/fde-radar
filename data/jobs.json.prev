@@ -1,6 +1,13 @@
 [
  {
   "co": "anthropic",
+  "title": "Forward Deployed  Engineer",
+  "loc": "Tokyo, Japan",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
+  "status": "open"
+ },
+ {
+  "co": "anthropic",
   "title": "Staff Forward Deployed Engineer, Life Sciences",
   "loc": "San Francisco, CA | New York City, NY",
   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008",
@@ -134,6 +141,41 @@
  },
  {
   "co": "databricks",
+  "title": "Senior Solutions Engineer",
+  "loc": "Delhi, India",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8972004002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Senior Solutions Engineer",
+  "loc": "Mumbai, India",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8972003002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Senior Solutions Engineer",
+  "loc": "Bengaluru, India",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8918882002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Associate Forward Deployed Engineer (FDE)",
+  "loc": "Remote - Brazil; Sao Paulo, Brazil",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8686204002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Forward Deployed Engineer",
+  "loc": "Remote - Brazil; Sao Paulo, Brazil",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8934111002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
   "title": "Deployment Strategist - AMER Enterprise",
   "loc": "United States",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8968061002",
@@ -165,41 +207,6 @@
   "title": "Deployment Strategist, FDE",
   "loc": "Tokyo, Japan",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8922947002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Sr. Solutions Engineer (Pre-sales) - Digital Native Business (DNB)",
-  "loc": "Tokyo, Japan",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8785041002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Deployment Strategist",
-  "loc": "Amsterdam, Netherlands",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8960960002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Staff Deployment Strategist",
-  "loc": "Paris, France",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8960967002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Deployment Strategist",
-  "loc": "Munich, Germany",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8960976002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Deployment Strategist",
-  "loc": "London, United Kingdom",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8960956002",
   "status": "open"
  },
  {
