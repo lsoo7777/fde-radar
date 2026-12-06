@@ -85,13 +85,6 @@
  },
  {
   "co": "scaleai",
-  "title": "Staff Full-Stack Software Engineer, (Forward Deployed), GPS",
-  "loc": "Riyadh, Saudi Arabia",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4732430005",
-  "status": "open"
- },
- {
-  "co": "scaleai",
   "title": "Forward Deployed Product Manager, Public Sector",
   "loc": "New York, NY; Washington, DC",
   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4713648005",
@@ -137,6 +130,20 @@
   "title": "Solutions Engineer (Clearance Required)",
   "loc": "Washington, DC",
   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4663481005",
+  "status": "open"
+ },
+ {
+  "co": "scaleai",
+  "title": "Forward Deployed Product Manager, Enterprise",
+  "loc": "London, UK",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4644742005",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Deployment Strategist - AMER Industries",
+  "loc": "United States",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8968108002",
   "status": "open"
  },
  {
@@ -203,13 +210,6 @@
   "status": "open"
  },
  {
-  "co": "databricks",
-  "title": "Deployment Strategist, FDE",
-  "loc": "Tokyo, Japan",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8922947002",
-  "status": "open"
- },
- {
   "co": "vercel",
   "title": "Partner Solutions Engineer",
   "loc": "Hybrid - San Francisco",
@@ -228,6 +228,34 @@
   "title": "Forward-Deployed Engineer",
   "loc": "Hybrid - San Francisco, New York City, Austin",
   "url": "https://job-boards.greenhouse.io/vercel/jobs/5752684004",
+  "status": "open"
+ },
+ {
+  "co": "gleanwork",
+  "title": "Forward Deployed Product Manager, Manufacturing",
+  "loc": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761010005",
+  "status": "open"
+ },
+ {
+  "co": "gleanwork",
+  "title": "Forward Deployed Product Manager, Consumer & Retail",
+  "loc": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760899005",
+  "status": "open"
+ },
+ {
+  "co": "gleanwork",
+  "title": "Forward Deployed Product Manager, Financial Services",
+  "loc": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760897005",
+  "status": "open"
+ },
+ {
+  "co": "gleanwork",
+  "title": "Forward Deployed Product Manager, Life Sciences",
+  "loc": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760878005",
   "status": "open"
  },
  {
@@ -270,34 +298,6 @@
   "title": "Solutions Engineer (EMEA Shift)",
   "loc": "Bangalore, India",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747460005",
-  "status": "open"
- },
- {
-  "co": "gleanwork",
-  "title": "Solutions Engineer, Canada",
-  "loc": "Remote - Canada",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4749825005",
-  "status": "open"
- },
- {
-  "co": "gleanwork",
-  "title": "Solutions Engineer, LATAM",
-  "loc": "Mexico City, Mexico",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746510005",
-  "status": "open"
- },
- {
-  "co": "gleanwork",
-  "title": "Solutions Engineer, LATAM",
-  "loc": "São Paulo, Brazil",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746508005",
-  "status": "open"
- },
- {
-  "co": "gleanwork",
-  "title": "Solutions Engineering Manager, Central",
-  "loc": "Remote - US",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4743056005",
   "status": "open"
  },
  {
@@ -379,6 +379,13 @@
  },
  {
   "co": "openai",
+  "title": "Forward Deployed Engineer (FDE), Legal-SF",
+  "loc": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/openai/832094fd-4d89-4fe4-bc18-9ba88d347a18",
+  "status": "open"
+ },
+ {
+  "co": "openai",
   "title": "Learning Specialist, Forward-Deployed Engineering",
   "loc": "San Francisco",
   "url": "https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19",
@@ -438,13 +445,6 @@
   "title": "Deployment Lead (DL), FDE - Seoul",
   "loc": "Seoul, South Korea",
   "url": "https://jobs.ashbyhq.com/openai/e47f0627-6aef-49b0-beea-f46cb6cc07ad",
-  "status": "open"
- },
- {
-  "co": "openai",
-  "title": "Manager, Deployment Lead, Forward Deployed Engineering (FDE) - Singapore",
-  "loc": "Singapore",
-  "url": "https://jobs.ashbyhq.com/openai/1ddf1fcf-a647-4016-92c3-2da4b45d1b15",
   "status": "open"
  },
  {
@@ -806,6 +806,20 @@
  },
  {
   "co": "baseten",
+  "title": "Forward Deployed Engineer",
+  "loc": "London",
+  "url": "https://jobs.ashbyhq.com/baseten/f4a37be3-ae24-43ba-9d98-f45e12a4a685",
+  "status": "open"
+ },
+ {
+  "co": "baseten",
+  "title": "Engineering Manager, Forward Deployed Engineering (LLM)",
+  "loc": "New York",
+  "url": "https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9",
+  "status": "open"
+ },
+ {
+  "co": "baseten",
   "title": "Technical Program Manager, Forward Deployed Engineering",
   "loc": "San Francisco",
   "url": "https://jobs.ashbyhq.com/baseten/976f89ef-1065-45a7-8b51-31fecd1ef1e6",
@@ -879,13 +893,6 @@
   "title": "Forward Deployed Engineer, Infrastructure Specialist (Middle East)",
   "loc": "Middle East",
   "url": "https://jobs.ashbyhq.com/cohere/291e5dee-dcda-49e6-a1b6-dae0d48f80af",
-  "status": "open"
- },
- {
-  "co": "cohere",
-  "title": "Forward Deployed Engineer, Agentic Platform",
-  "loc": "United States",
-  "url": "https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9",
   "status": "open"
  },
  {
