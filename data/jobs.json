@@ -64,9 +64,9 @@
  },
  {
   "co": "anthropic",
-  "title": "Manager, Forward Deployed Engineering",
-  "loc": "New York City, NY",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
+  "title": "Forward Deployed Engineer",
+  "loc": "New York City, NY; San Francisco, CA; Seattle, WA",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
   "status": "open"
  },
  {
@@ -141,6 +141,13 @@
  },
  {
   "co": "databricks",
+  "title": "Senior Forward Deployed Engineer (Retail)",
+  "loc": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8971681002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
   "title": "Deployment Strategist - AMER Industries",
   "loc": "United States",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8968108002",
@@ -203,13 +210,6 @@
   "status": "open"
  },
  {
-  "co": "databricks",
-  "title": "Senior Engagement Manager, Forward Deployed Engineering",
-  "loc": "Amsterdam, Netherlands",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8910866002",
-  "status": "open"
- },
- {
   "co": "vercel",
   "title": "Partner Solutions Engineer",
   "loc": "Hybrid - San Francisco",
@@ -228,6 +228,13 @@
   "title": "Forward-Deployed Engineer",
   "loc": "Hybrid - San Francisco, New York City, Austin",
   "url": "https://job-boards.greenhouse.io/vercel/jobs/5752684004",
+  "status": "open"
+ },
+ {
+  "co": "gleanwork",
+  "title": "Strategic Solutions Engineer, East",
+  "loc": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761392005",
   "status": "open"
  },
  {
@@ -291,13 +298,6 @@
   "title": "Enterprise Solutions Engineer, East",
   "loc": "Remote - US",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755859005",
-  "status": "open"
- },
- {
-  "co": "gleanwork",
-  "title": "Solutions Engineer (EMEA Shift)",
-  "loc": "Bangalore, India",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747460005",
   "status": "open"
  },
  {
@@ -998,13 +998,6 @@
   "title": "Forward Deployed Engineer (UK)",
   "loc": "London Office",
   "url": "https://jobs.ashbyhq.com/replit/f32821e3-8b65-4565-b12f-3a2f3e399fb9",
-  "status": "open"
- },
- {
-  "co": "replit",
-  "title": "Forward Deployed Engineer",
-  "loc": "Foster City, CA",
-  "url": "https://jobs.ashbyhq.com/replit/9a56d0ac-db44-4dc1-b960-2364557bf4c8",
   "status": "open"
  },
  {
