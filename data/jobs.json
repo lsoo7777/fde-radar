@@ -141,6 +141,13 @@
  },
  {
   "co": "databricks",
+  "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+  "loc": "Maryland; Virginia; Washington, D.C.",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8931449002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
   "title": "Senior Forward Deployed Engineer (Retail)",
   "loc": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8971681002",
@@ -200,13 +207,6 @@
   "title": "Sr. Technical Program Manager, FDE",
   "loc": "USCA",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8950954002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Sr. Technical Program Manager, FDE",
-  "loc": "USCA",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8950952002",
   "status": "open"
  },
  {
@@ -760,13 +760,6 @@
   "title": "Forward Deployed Investment Professional, Private Credit",
   "loc": "London",
   "url": "https://jobs.ashbyhq.com/harvey/8407b840-8645-471b-8bbf-f4c6c8861a2d",
-  "status": "open"
- },
- {
-  "co": "harvey",
-  "title": "Forward Deployed Finance Engineer, Private Credit",
-  "loc": "New York",
-  "url": "https://jobs.ashbyhq.com/harvey/43c6e218-ea85-4519-b2fe-dd188ff3234f",
   "status": "open"
  },
  {
