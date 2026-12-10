@@ -141,6 +141,27 @@
  },
  {
   "co": "databricks",
+  "title": "Sr. Solutions Engineer",
+  "loc": "United States",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8918561002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Senior Solutions Engineer",
+  "loc": "London, United Kingdom",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8958318002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Senior Solutions Engineer - Nordics Geo",
+  "loc": "Stockholm, Sweden",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8933011002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
   "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
   "loc": "Maryland; Virginia; Washington, D.C.",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8931449002",
@@ -186,27 +207,6 @@
   "title": "Associate Forward Deployed Engineer (FDE)",
   "loc": "Remote - Brazil; Sao Paulo, Brazil",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8686204002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Forward Deployed Engineer",
-  "loc": "Remote - Brazil; Sao Paulo, Brazil",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8934111002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Deployment Strategist - AMER Enterprise",
-  "loc": "United States",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8968061002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Sr. Technical Program Manager, FDE",
-  "loc": "USCA",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8950954002",
   "status": "open"
  },
  {
@@ -351,13 +351,6 @@
  },
  {
   "co": "samsara",
-  "title": "Senior Sales Engineer - Enterprise UK&I",
-  "loc": "Remote - UK",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417333",
-  "status": "open"
- },
- {
-  "co": "samsara",
   "title": "Sales Engineer, SE Desk- Mexico",
   "loc": "Remote - Mexico",
   "url": "https://job-boards.greenhouse.io/samsara/jobs/8353148",
@@ -375,6 +368,13 @@
   "title": "Senior Sales Engineer, France",
   "loc": "Remote - France",
   "url": "https://job-boards.greenhouse.io/samsara/jobs/8382746",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Enterprise Sales Engineer - Public Sector - West",
+  "loc": "Remote - US",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8353150",
   "status": "open"
  },
  {
@@ -449,6 +449,34 @@
  },
  {
   "co": "cognition",
+  "title": "Solutions Engineer Lead - EMEA",
+  "loc": "London",
+  "url": "https://jobs.ashbyhq.com/cognition/90a86a26-4037-42d7-bbdc-6e884680e131",
+  "status": "open"
+ },
+ {
+  "co": "cognition",
+  "title": "Solutions Engineer - EMEA",
+  "loc": "London",
+  "url": "https://jobs.ashbyhq.com/cognition/4c0acd88-223f-4659-accd-d67728be096b",
+  "status": "open"
+ },
+ {
+  "co": "cognition",
+  "title": "Solutions Engineer Lead - US",
+  "loc": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/cognition/30a67c92-b908-4e07-b0aa-4b046d66113c",
+  "status": "open"
+ },
+ {
+  "co": "cognition",
+  "title": "Solutions Engineer",
+  "loc": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/cognition/b4896944-4a0b-42d2-828f-8ac365745a8f",
+  "status": "open"
+ },
+ {
+  "co": "cognition",
   "title": "Forward Deployed Engineer - MENA",
   "loc": "Riyadh",
   "url": "https://jobs.ashbyhq.com/cognition/0ad5c578-71c4-47aa-b0b3-6c79a6343c96",
@@ -487,34 +515,6 @@
   "title": "Forward Deployed Engineer - Spain",
   "loc": "Southern Europe",
   "url": "https://jobs.ashbyhq.com/cognition/aed2d6fc-925f-4f6a-820b-008ffa024026",
-  "status": "open"
- },
- {
-  "co": "cognition",
-  "title": "Forward Deployed Engineer - LATAM",
-  "loc": "Mexico City",
-  "url": "https://jobs.ashbyhq.com/cognition/09fa3cff-f57d-41dd-a56b-cb323c927ce6",
-  "status": "open"
- },
- {
-  "co": "cognition",
-  "title": "Forward Deployed Engineer - ANZ",
-  "loc": "Sydney",
-  "url": "https://jobs.ashbyhq.com/cognition/4bf50602-b880-40d2-9c8c-18d4372a8b02",
-  "status": "open"
- },
- {
-  "co": "cognition",
-  "title": "Forward Deployed Engineer - South Korea",
-  "loc": "South Korea",
-  "url": "https://jobs.ashbyhq.com/cognition/6cf034bd-7731-49e4-8a1a-86739c9cb02e",
-  "status": "open"
- },
- {
-  "co": "cognition",
-  "title": "Forward Deployed Engineer - LATAM",
-  "loc": "Sao Paulo",
-  "url": "https://jobs.ashbyhq.com/cognition/8139c589-494a-449a-b608-b11a689e7b2e",
   "status": "open"
  },
  {
@@ -589,14 +589,14 @@
  },
  {
   "co": "langchain",
-  "title": "Sales Engineering Manager, Northern Europe & DACH",
+  "title": "Sales Engineering Manager (Northern Europe & DACH)",
   "loc": "Amsterdam",
   "url": "https://jobs.ashbyhq.com/langchain/0ce4562c-3a98-408f-8945-15d8d4af6cb6",
   "status": "open"
  },
  {
   "co": "langchain",
-  "title": "Deployed Engineer (Singapore) - APAC",
+  "title": "Deployed Engineer (Singapore)",
   "loc": "Singapore",
   "url": "https://jobs.ashbyhq.com/langchain/c02afa2f-5544-411d-a4e2-8bdc199b0c53",
   "status": "open"
@@ -655,6 +655,13 @@
   "title": "Deployed Engineer (Charlotte)",
   "loc": "Charlotte, NC",
   "url": "https://jobs.ashbyhq.com/langchain/d7454c6d-7025-4e46-befc-e23bedd8f452",
+  "status": "open"
+ },
+ {
+  "co": "sierra",
+  "title": "Enterprise Sales Engineer, Nordics",
+  "loc": "Stockholm",
+  "url": "https://jobs.ashbyhq.com/Sierra/c7bf735e-9dfa-4976-b062-e657a4ca7582",
   "status": "open"
  },
  {
@@ -718,13 +725,6 @@
   "title": "Enterprise Sales Engineer - Majors, Retail",
   "loc": "San Francisco, CA",
   "url": "https://jobs.ashbyhq.com/Sierra/b870fc11-f984-4aa8-9f16-26feb0281789",
-  "status": "open"
- },
- {
-  "co": "sierra",
-  "title": "Enterprise Sales Engineer - Majors, Consumer Business Services",
-  "loc": "San Francisco, CA",
-  "url": "https://jobs.ashbyhq.com/Sierra/245f2cf8-84a5-4a33-9193-e0139f88e0f2",
   "status": "open"
  },
  {
