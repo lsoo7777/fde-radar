@@ -141,6 +141,20 @@
  },
  {
   "co": "databricks",
+  "title": "Evergreen - AI Engineer, AI FDE",
+  "loc": "Bengaluru, India",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8878948002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Evergreen - AI Engineer, AI FDE",
+  "loc": "Mumbai, India",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8878949002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
   "title": "Sr. Solutions Engineer",
   "loc": "United States",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8918561002",
@@ -193,20 +207,6 @@
   "title": "Senior Solutions Engineer",
   "loc": "Mumbai, India",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8972003002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Senior Solutions Engineer",
-  "loc": "Bengaluru, India",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8918882002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Associate Forward Deployed Engineer (FDE)",
-  "loc": "Remote - Brazil; Sao Paulo, Brazil",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8686204002",
   "status": "open"
  },
  {
@@ -323,13 +323,6 @@
  },
  {
   "co": "samsara",
-  "title": "Manager, Mid-Market Sales Engineering-Mexico",
-  "loc": "Remote - Mexico",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8386022",
-  "status": "open"
- },
- {
-  "co": "samsara",
   "title": "Senior Sales Engineer - UK",
   "loc": "Remote - UK",
   "url": "https://job-boards.greenhouse.io/samsara/jobs/8417306",
@@ -347,6 +340,13 @@
   "title": "Enterprise Core Sales Engineer - France",
   "loc": "Remote - France",
   "url": "https://job-boards.greenhouse.io/samsara/jobs/8417295",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Senior Sales Engineer - Enterprise UK&I",
+  "loc": "Remote - UK",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417333",
   "status": "open"
  },
  {
@@ -449,6 +449,20 @@
  },
  {
   "co": "cognition",
+  "title": "Solutions Engineer Lead - APAC",
+  "loc": "Singapore",
+  "url": "https://jobs.ashbyhq.com/cognition/71b8cd47-44fe-456d-98b0-5f9c0cc36d74",
+  "status": "open"
+ },
+ {
+  "co": "cognition",
+  "title": "Solutions Engineer - APAC",
+  "loc": "Singapore",
+  "url": "https://jobs.ashbyhq.com/cognition/62c8e57e-eec7-4594-8213-af32f71cb9c6",
+  "status": "open"
+ },
+ {
+  "co": "cognition",
   "title": "Solutions Engineer Lead - EMEA",
   "loc": "London",
   "url": "https://jobs.ashbyhq.com/cognition/90a86a26-4037-42d7-bbdc-6e884680e131",
@@ -501,20 +515,6 @@
   "title": "Forward Deployed Engineer - London",
   "loc": "London",
   "url": "https://jobs.ashbyhq.com/cognition/818e3c35-d25b-4aec-a9e1-23cc8328d19c",
-  "status": "open"
- },
- {
-  "co": "cognition",
-  "title": "Partner Deployed Engineer - Europe",
-  "loc": "London",
-  "url": "https://jobs.ashbyhq.com/cognition/88d8cbd5-7288-439f-bf0f-cc07d567775b",
-  "status": "open"
- },
- {
-  "co": "cognition",
-  "title": "Forward Deployed Engineer - Spain",
-  "loc": "Southern Europe",
-  "url": "https://jobs.ashbyhq.com/cognition/aed2d6fc-925f-4f6a-820b-008ffa024026",
   "status": "open"
  },
  {
