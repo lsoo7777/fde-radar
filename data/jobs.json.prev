@@ -85,6 +85,13 @@
  },
  {
   "co": "scaleai",
+  "title": "Head of Solutions Engineering, EMEA",
+  "loc": "Doha, Qatar ; Dubai, UAE; Riyadh, Saudia Arabia; Doha, Qatar",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4713429005",
+  "status": "open"
+ },
+ {
+  "co": "scaleai",
   "title": "Forward Deployed Product Manager, Public Sector",
   "loc": "New York, NY; Washington, DC",
   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4713648005",
@@ -113,6 +120,13 @@
  },
  {
   "co": "scaleai",
+  "title": "Staff FullStack Software Engineer, (Forward Deployed), GPS",
+  "loc": "Doha, Qatar ",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4673314005",
+  "status": "open"
+ },
+ {
+  "co": "scaleai",
   "title": "Senior Full-Stack Software Engineer, (Forward Deployed), GPS",
   "loc": "London, UK",
   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4673310005",
@@ -126,17 +140,10 @@
   "status": "open"
  },
  {
-  "co": "scaleai",
-  "title": "Solutions Engineer (Clearance Required)",
-  "loc": "Washington, DC",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4663481005",
-  "status": "open"
- },
- {
-  "co": "scaleai",
-  "title": "Forward Deployed Product Manager, Enterprise",
-  "loc": "London, UK",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4644742005",
+  "co": "databricks",
+  "title": "Manager/Senior Manager, Forward Deployed Engineering",
+  "loc": "Remote - India",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8741936002",
   "status": "open"
  },
  {
@@ -200,13 +207,6 @@
   "title": "Senior Forward Deployed Engineer (Retail)",
   "loc": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8971681002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Deployment Strategist - AMER Industries",
-  "loc": "United States",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8968108002",
   "status": "open"
  },
  {
