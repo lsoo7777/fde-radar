@@ -1,0 +1,137 @@
+{
+  "updated": "2026-12-14",
+  "window_days": 7,
+  "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
+  "items": [
+    {
+      "title": "OpenAI releases GPT-6.3 Astra with audio and video understanding and a new persistent mode, at unchanged API prices",
+      "summary": "GPT-6.3 Astra is rolling out in ChatGPT, Codex and the API as gpt-6.3-astra at $8 input, $0.40 cached and $40 output per million tokens, with OpenAI reporting 67.3% on Terminal-Bench 4.1 and a persistent mode in Codex and the Responses API that can work on one request for hours.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date_published": "2026-12-11",
+      "source": "OpenAI",
+      "tag": "models",
+      "why_it_matters_for_FDEs": "Same price as GPT-6.2 Astra, so swapping it into customer evals is cheap; audio perception in the Responses API also lets you evaluate voice agents on the recording, not just the transcript.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "GitHub Copilot adds decision models for fast yes/no, multiple-choice and scoring calls",
+      "summary": "In public preview on all Copilot plans, decision models answer structured questions with a probability for each answer in one pass, up to 32 questions per decisions.ask call in the Copilot SDK or via copilot -p --decision for headless scripts.",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "date_published": "2026-12-12",
+      "source": "GitHub",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Routing, escalation and output-scoring steps in customer agents can move off full chat turns and JSON parsing onto a cheaper call that returns calibrated probabilities you can threshold.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "GitHub Copilot can now chain tool calls in a sandboxed JavaScript program",
+      "summary": "In opt-in public preview across Copilot CLI, the Copilot app, VS Code and the SDK, the model can write a short program run through a run_program tool to chain calls, loop and filter output, while every tool call still goes through normal permission prompts and sandbox settings.",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "date_published": "2026-12-10",
+      "source": "GitHub",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "Fewer model round trips means faster, cheaper multi-step workflows over customer data, without loosening the permission model your security reviewers signed off on.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "Cursor makes Cloud Agents multiplayer in Slack, Teams, GitHub, Linear and Jira, running under team-owned service accounts",
+      "summary": "Teammates can mention @Build in a Slack or Teams thread (or @cursor on GitHub PRs) to add context or steer a running agent, and agents on shared surfaces run under a team service account so personal secrets and files never attach to the agent VM.",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "date_published": "2026-12-07",
+      "source": "Cursor",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "A ready pattern for deploying shared coding agents into customer chat tools: per-user auth and billing with a team-owned identity answers the 'whose credentials does the bot use' question.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "Vercel's 2026 AI Gateway report: open-weight models hit 62% of tokens and agents drove nearly 90% of November spend",
+      "summary": "Vercel's year-in-review of AI Gateway traffic says Anthropic led spend every month but its margin halved, open-weight models went from 7% to 62% of tokens in 11 months, and Anthropic overtook OpenAI as new teams' most common first choice.",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "date_published": "2026-12-09",
+      "source": "Vercel",
+      "tag": "industry",
+      "why_it_matters_for_FDEs": "First-party usage data to back model recommendations: frontier closed models for hard agent steps, open-weight models for high-volume workloads where customers care about unit cost.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "Google launches Gemini Transcribe Live 1 and Gemini Transcribe 1 speech-to-text models in the Gemini API",
+      "summary": "The live model streams across 88 languages for voice agents and noisy phone calls, the batch model handles up to eight hours of audio with timestamps and speaker separation, and both accept up to 1,000 custom terms.",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "date_published": "2026-12-10",
+      "source": "Google DeepMind",
+      "tag": "models",
+      "why_it_matters_for_FDEs": "Custom vocabulary of up to 1,000 terms targets the product names and jargon that break transcription in customer call-center and voice-agent deployments.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "Mozilla's GPT-6 Cyber agent workflow found 146 Firefox bugs in about three weeks, 17 of them high-severity",
+      "summary": "OpenAI's case study says Mozilla built an agentic workflow that inspects Firefox code, tests suspected vulnerabilities with Mozilla's fuzzers and produces reproducible test cases, with engineers reviewing and writing final patches.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date_published": "2026-12-11",
+      "source": "OpenAI",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "A reference design for security-agent deployments: the agent must prove each finding with a reproducible test before it reaches human review, which keeps false positives off engineers' desks.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "Google AI Ultra subscribers can use Gemini 4 inside third-party coding agents like Amp, OpenCode and Pi",
+      "summary": "A pilot running through January 9, 2027 gives Ultra subscribers a separate monthly Gemini 4 allowance in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi without touching Antigravity limits.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "date_published": "2026-12-09",
+      "source": "Google",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "A low-cost way to test Gemini 4 in the coding agents you already use before recommending it to customers; note it is a personal-plan pilot, not an enterprise option.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "Vercel Connect adds connector requests so teams can ask for and approve app integrations",
+      "summary": "Users can request a connector showing the service, scopes, triggers and reason, from the dashboard, the Vercel CLI or an agent through the Vercel MCP server, and admins approve or reject it on a Requests page.",
+      "url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+      "date_published": "2026-12-11",
+      "source": "Vercel",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Gives customers an auditable approval step for the Slack, GitHub and API access agents need, a common blocker in enterprise rollouts.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "Vercel Sandbox gives agents managed AI Gateway credentials, with no API key in the sandbox",
+      "summary": "When AI Gateway is enabled at sandbox creation, Vercel configures the bundled fx, Claude Code, Codex, Pi and OpenCode agents to call models through the gateway without creating or passing in an API key.",
+      "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-managed-ai-gateway-credentials",
+      "date_published": "2026-12-08",
+      "source": "Vercel",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Keeps model keys out of the sandbox where an untrusted agent runs, which simplifies security review for hosted agent workloads.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "Hugging Face releases recall-eval, a benchmark for memory tools on real coding-agent transcripts",
+      "summary": "The dataset holds 676 questions across six sets of Claude Code, Codex, pi and other sessions in English, Chinese and Portuguese, with message-level ground truth, a zero-dependency scorer and a baseline memory tool.",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "date_published": "2026-12-09",
+      "source": "Hugging Face",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "Lets you measure an agent memory layer on tool-call-heavy sessions rather than chat logs before promising customers that the agent remembers past work.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "GitHub Copilot app can create and edit Word, Excel and PowerPoint files",
+      "summary": "In public preview, Copilot can create Office files or open existing OneDrive and SharePoint files in a canvas next to the chat for editing and real-time co-authoring; it is on by default for individual plans and off by default for Business and Enterprise.",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "date_published": "2026-12-09",
+      "source": "GitHub",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Enterprise customers must turn the policy on before teams can use it, so check the admin setting before you demo it.",
+      "verified": "2026-12-14"
+    },
+    {
+      "title": "Google DeepMind launches Nano Banana 3 with object-level edits, layers and transparent backgrounds",
+      "summary": "The new image model isolates objects, splits images into editable layers, keeps subjects consistent across turns and upscales to 8K, and is available in the Gemini app, Google AI Studio, Adobe and Figma.",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date_published": "2026-12-08",
+      "source": "Google DeepMind",
+      "tag": "models",
+      "why_it_matters_for_FDEs": "Edits that leave the rest of the image untouched make image generation workable for customer marketing and e-commerce pipelines that need brand-safe, repeatable output.",
+      "verified": "2026-12-14"
+    }
+  ]
+}

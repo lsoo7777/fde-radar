@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
+    {
+      "title": "OpenAI launches Skydive, real-time voice and text computer use in the ChatGPT desktop app for macOS",
+      "summary": "Skydive watches your screen and clicks, types and navigates your Mac apps as you speak or type, which OpenAI says is over 10x faster than ChatGPT's existing computer use, rolling out to Pro users (outside the EEA, UK and Switzerland) and all Business Premium users, with Windows promised soon.",
+      "url": "https://openai.com/index/meet-skydive",
+      "date_published": "2026-12-14",
+      "source": "OpenAI",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "Computer use fast enough to watch live reopens desktop automation for customers whose legacy apps have no API, but it acts with the user's own access, so scope which apps and accounts it can touch before you pilot it.",
+      "verified": "2026-12-15"
+    },
+    {
+      "title": "DeepSeek releases open-weight DeepSeek-V4.1-Flash-1214 with parallel tool calling under an MIT license",
+      "summary": "DeepSeek's model card says the upgrade uses parallel tool calls to cut tool round trips and end-to-end task time, scores 61.1 on Terminal-Bench 4.1 (versus 39.2 for the October release) with a 1M-token context window, and Vercel added it to AI Gateway the same day.",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "date_published": "2026-12-14",
+      "source": "Hugging Face",
+      "tag": "models",
+      "why_it_matters_for_FDEs": "An MIT-licensed agentic model close to proprietary coding scores gives customers who need self-hosting or data residency a credible option to put through your evals.",
+      "verified": "2026-12-15"
+    },
+    {
+      "title": "Google launches a proactive Gemini agent that works across Gmail, Calendar and the web in one continuous conversation",
+      "summary": "The new Agent tab in the Gemini app, free starting in the US, Canada, Australia and South Korea, flags urgent emails, organizes your calendar, compares prices and calls businesses in the background, and Gemini Live gains agentic tasks in 70+ languages.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "date_published": "2026-12-14",
+      "source": "Google",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "End users will now expect any assistant you deploy to act proactively across their tools in one thread, which raises the bar for connector coverage and permission design in customer builds.",
+      "verified": "2026-12-15"
+    },
+    {
+      "title": "npm will expire bypass-2FA tokens for direct publishing on February 28, 2027",
+      "summary": "npm plans to auto-expire granular access tokens that bypass 2FA for direct publishing, so CI pipelines need to move to trusted publishing or to staged publishing, where a maintainer approves each release with 2FA.",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "date_published": "2026-12-14",
+      "source": "GitHub",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Any customer pipeline or agent that publishes npm packages with a long-lived token will break in February, so check for those tokens now and switch to trusted publishing.",
+      "verified": "2026-12-15"
+    },
     {
       "title": "OpenAI releases GPT-6.3 Astra with audio and video understanding and a new persistent mode, at unchanged API prices",
       "summary": "GPT-6.3 Astra is rolling out in ChatGPT, Codex and the API as gpt-6.3-astra at $8 input, $0.40 cached and $40 output per million tokens, with OpenAI reporting 67.3% on Terminal-Bench 4.1 and a persistent mode in Codex and the Responses API that can work on one request for hours.",
@@ -111,26 +151,6 @@
       "source": "Hugging Face",
       "tag": "agents",
       "why_it_matters_for_FDEs": "Lets you measure an agent memory layer on tool-call-heavy sessions rather than chat logs before promising customers that the agent remembers past work.",
-      "verified": "2026-12-14"
-    },
-    {
-      "title": "GitHub Copilot app can create and edit Word, Excel and PowerPoint files",
-      "summary": "In public preview, Copilot can create Office files or open existing OneDrive and SharePoint files in a canvas next to the chat for editing and real-time co-authoring; it is on by default for individual plans and off by default for Business and Enterprise.",
-      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-      "date_published": "2026-12-09",
-      "source": "GitHub",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Enterprise customers must turn the policy on before teams can use it, so check the admin setting before you demo it.",
-      "verified": "2026-12-14"
-    },
-    {
-      "title": "Google DeepMind launches Nano Banana 3 with object-level edits, layers and transparent backgrounds",
-      "summary": "The new image model isolates objects, splits images into editable layers, keeps subjects consistent across turns and upscales to 8K, and is available in the Gemini app, Google AI Studio, Adobe and Figma.",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "date_published": "2026-12-08",
-      "source": "Google DeepMind",
-      "tag": "models",
-      "why_it_matters_for_FDEs": "Edits that leave the rest of the image untouched make image generation workable for customer marketing and e-commerce pipelines that need brand-safe, repeatable output.",
       "verified": "2026-12-14"
     }
   ]
