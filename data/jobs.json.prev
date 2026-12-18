@@ -99,13 +99,6 @@
  },
  {
   "co": "scaleai",
-  "title": "Staff Frontier Agents Engineer (Forward Deployed Engineering)",
-  "loc": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4694865005",
-  "status": "open"
- },
- {
-  "co": "scaleai",
   "title": "Senior Frontier Agents Engineer (Forward Deployed Engineering)",
   "loc": "San Francisco, CA",
   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4694863005",
@@ -137,6 +130,27 @@
   "title": "Forward Deployed Product Manager, Enterprise",
   "loc": "New York, NY",
   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4673051005",
+  "status": "open"
+ },
+ {
+  "co": "scaleai",
+  "title": "Solutions Engineer (Clearance Required)",
+  "loc": "Washington, DC",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4663481005",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Sr. Forward Deployed Engineer",
+  "loc": "Stockholm, Sweden",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8987076002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Sr. Forward Deployed Engineer (Financial Services)",
+  "loc": "New York City, New York",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8979821002",
   "status": "open"
  },
  {
@@ -193,20 +207,6 @@
   "title": "Senior Technical Program Manager, Forward Deployed Engineering",
   "loc": "London, United Kingdom",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8982643002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Deployment Strategist",
-  "loc": "London, United Kingdom",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8969713002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Forward Deployed Engineer- Montreal, CA",
-  "loc": "Montréal, Canada",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8980152002",
   "status": "open"
  },
  {
@@ -294,83 +294,6 @@
   "status": "open"
  },
  {
-  "co": "figma",
-  "title": "Forward Deployed Engineer",
-  "loc": "San Francisco, CA • New York, NY • United States",
-  "url": "https://job-boards.greenhouse.io/figma/jobs/6158162004",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Enterprise Sales Engineer- Northeast",
-  "loc": "Remote - DC; Remote - NJ Metro; Remote - NYC; Remote - SF Bay Area; Remote - VA Metro",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8476334",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Manager, Enterprise Core Sales Engineering - Midwest",
-  "loc": "Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8464987",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Mid-Market Sales Engineer",
-  "loc": "Remote - UK",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8433469",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Enterprise Sales Engineer - TOLA",
-  "loc": "Remote - OK; Remote - TX",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/7985041",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Manager, Mid-Market Sales Engineering-Mexico",
-  "loc": "Remote - Mexico",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8386022",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Senior Sales Engineer - UK",
-  "loc": "Remote - UK",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417306",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Enterprise Core Sales Engineer - DACH",
-  "loc": "Remote - Germany",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417297",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Enterprise Core Sales Engineer - France",
-  "loc": "Remote - France",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417295",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Senior Sales Engineer - Enterprise UK&I",
-  "loc": "Remote - UK",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417333",
-  "status": "open"
- },
- {
-  "co": "samsara",
-  "title": "Sales Engineer, SE Desk- Mexico",
-  "loc": "Remote - Mexico",
-  "url": "https://job-boards.greenhouse.io/samsara/jobs/8353148",
-  "status": "open"
- },
- {
   "co": "openai",
   "title": "Manager, Forward Deployed Engineering - UAE",
   "loc": "Abu Dhabi, UAE",
@@ -442,20 +365,6 @@
  },
  {
   "co": "cognition",
-  "title": "Solutions Engineer Lead - APAC",
-  "loc": "Singapore",
-  "url": "https://jobs.ashbyhq.com/cognition/71b8cd47-44fe-456d-98b0-5f9c0cc36d74",
-  "status": "open"
- },
- {
-  "co": "cognition",
-  "title": "Solutions Engineer - APAC",
-  "loc": "Singapore",
-  "url": "https://jobs.ashbyhq.com/cognition/62c8e57e-eec7-4594-8213-af32f71cb9c6",
-  "status": "open"
- },
- {
-  "co": "cognition",
   "title": "Solutions Engineer Lead - EMEA",
   "loc": "London",
   "url": "https://jobs.ashbyhq.com/cognition/90a86a26-4037-42d7-bbdc-6e884680e131",
@@ -508,6 +417,20 @@
   "title": "Forward Deployed Engineer - London",
   "loc": "London",
   "url": "https://jobs.ashbyhq.com/cognition/818e3c35-d25b-4aec-a9e1-23cc8328d19c",
+  "status": "open"
+ },
+ {
+  "co": "cognition",
+  "title": "Partner Deployed Engineer - Europe",
+  "loc": "London",
+  "url": "https://jobs.ashbyhq.com/cognition/88d8cbd5-7288-439f-bf0f-cc07d567775b",
+  "status": "open"
+ },
+ {
+  "co": "cognition",
+  "title": "Forward Deployed Engineer - Spain",
+  "loc": "Southern Europe",
+  "url": "https://jobs.ashbyhq.com/cognition/aed2d6fc-925f-4f6a-820b-008ffa024026",
   "status": "open"
  },
  {
@@ -855,6 +778,13 @@
  },
  {
   "co": "cohere",
+  "title": "Forward Deployed Engineer - Product Infra",
+  "loc": "Canada",
+  "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+  "status": "open"
+ },
+ {
+  "co": "cohere",
   "title": "Forward Deployed Engineer - Product Infra - Performance",
   "loc": "Canada",
   "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
@@ -876,7 +806,7 @@
  },
  {
   "co": "cohere",
-  "title": "Forward Deployed Engineer, Infrastructure Specialist (North America)",
+  "title": "Forward Deployed Engineer, Infrastructure Specialist (Canada)",
   "loc": "Toronto",
   "url": "https://jobs.ashbyhq.com/cohere/be48aafc-9610-4ebd-8414-a0722a3cd59a",
   "status": "open"
@@ -914,13 +844,6 @@
   "title": "Forward Deployed Engineer, Agentic Platform (UK Public Sector)",
   "loc": "United Kingdom",
   "url": "https://jobs.ashbyhq.com/cohere/691982e3-9357-42e4-b4c3-a65cae906935",
-  "status": "open"
- },
- {
-  "co": "cohere",
-  "title": "Forward Deployed Engineer, Agentic Platform (Europe)",
-  "loc": "Europe",
-  "url": "https://jobs.ashbyhq.com/cohere/2d256112-b336-4539-8133-a0bf7f6698f0",
   "status": "open"
  },
  {
@@ -1002,6 +925,13 @@
  },
  {
   "co": "palantir",
+  "title": "Forward Deployed Software Engineer - Commercial",
+  "loc": "Warsaw, Poland",
+  "url": "https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e",
+  "status": "open"
+ },
+ {
+  "co": "palantir",
   "title": "Forward Deployed Software Engineer - Germany Forward Deployed",
   "loc": "Washington, D.C.",
   "url": "https://jobs.lever.co/palantir/491a0133-b580-45c3-9fd4-2314faf82fb9",
@@ -1064,13 +994,6 @@
   "status": "open"
  },
  {
-  "co": "palantir",
-  "title": "Forward Deployed Software Engineer - US Government",
-  "loc": "Kitsap, WA",
-  "url": "https://jobs.lever.co/palantir/a2e9ab0f-4dd1-4744-92b9-edc7ae393c58",
-  "status": "open"
- },
- {
   "co": "lovable",
   "title": "Forward Deployed Engineering Lead",
   "loc": "Stockholm",
@@ -1103,6 +1026,69 @@
   "title": "Staff Forward Deployed Engineer",
   "loc": "London",
   "url": "https://jobs.ashbyhq.com/lovable/7fe39289-1f7f-47d4-8002-d3aeeaaaabc6",
+  "status": "open"
+ },
+ {
+  "co": "figma",
+  "title": "Forward Deployed Engineer",
+  "loc": "San Francisco, CA • New York, NY • United States",
+  "url": "https://job-boards.greenhouse.io/figma/jobs/6158162004",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Enterprise Sales Engineer- Northeast",
+  "loc": "Remote - DC; Remote - NJ Metro; Remote - NYC; Remote - SF Bay Area; Remote - VA Metro",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8476334",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Manager, Enterprise Core Sales Engineering - Midwest",
+  "loc": "Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8464987",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Mid-Market Sales Engineer",
+  "loc": "Remote - UK",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8433469",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Enterprise Sales Engineer - TOLA",
+  "loc": "Remote - OK; Remote - TX",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/7985041",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Senior Sales Engineer - UK",
+  "loc": "Remote - UK",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417306",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Enterprise Core Sales Engineer - DACH",
+  "loc": "Remote - Germany",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417297",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Enterprise Core Sales Engineer - France",
+  "loc": "Remote - France",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417295",
+  "status": "open"
+ },
+ {
+  "co": "samsara",
+  "title": "Senior Sales Engineer - Enterprise UK&I",
+  "loc": "Remote - UK",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8417333",
   "status": "open"
  },
  {
