@@ -1,8 +1,68 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
+    {
+      "title": "LangChain releases raven-1, a trajectory model that evaluates million-token agent runs at 450x lower cost than Opus 5.5",
+      "summary": "LangChain launched raven-1, a dedicated evaluation model that analyzes multi-million-token agent threads at roughly 90% of Claude Opus 5.5's accuracy for $0.00075 per request plus $0.0025 per million input tokens, returning exact evidence spans for each judgment.",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "date_published": "2026-12-16",
+      "source": "LangChain",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "Makes 100% production trajectory evaluation affordable instead of sampling 1–5% of runs, giving you traceable tool-call evidence when debugging customer agent regressions.",
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Vercel launches Audited ZDR on AI Gateway to restrict routing and failover to third-party audited zero-data-retention providers",
+      "summary": "Vercel added Standard and Strict Audited ZDR tiers to AI Gateway, limiting model routing and failover to providers whose zero data retention practices—across storage, subprocessors, staff access, and failover—have been verified by independent security audits.",
+      "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "date_published": "2026-12-17",
+      "source": "Vercel",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "Turns vendor ZDR claims into an enforceable gateway policy backed by published third-party audits, removing a common security-review blocker in regulated customer deployments.",
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Anthropic and Arm expand the Model Hardware Standard (MHS) for AI agents operating physical devices",
+      "summary": "Anthropic, HHMI Janelia, and Arm announced an expansion of the Model Hardware Standard, adding networking features and hardware-partner adoption so AI agents can control sensors, lab instruments, and robots through one interface with per-device safety limits.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "date_published": "2026-12-16",
+      "source": "Anthropic",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "Establishes an emerging MCP-like standard for physical equipment with built-in safety boundaries, worth tracking for manufacturing, robotics, and life-sciences customer engagements.",
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Vercel releases Agent Plugins 1.1, adding portable hooks across Codex, GitHub Copilot, Grok Build, Google Antigravity, and Kiro",
+      "summary": "Agent Plugins 1.1 lets plugin authors bundle lifecycle hooks alongside skills and MCP server configs in one shared package format supported across ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build, and Kiro.",
+      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "date_published": "2026-12-16",
+      "source": "Vercel",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "Lets you ship one standardized bundle of guardrails, checks, skills, and MCP configs across whatever coding agents a customer's engineering team already uses.",
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "LlamaIndex releases OCRia-1.7 document parsing models, crossing 90 on ParseBench-2",
+      "summary": "LlamaIndex introduced its OCRia-1.7 2B and 4B document parsing models, posting major gains on complex multi-series charts, nested tables, and visual grounding while outperforming general-purpose vision models on ParseBench-2.",
+      "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+      "date_published": "2026-12-17",
+      "source": "LlamaIndex",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Stronger chart and complex-table extraction in compact 2B/4B models directly improves enterprise RAG accuracy and lowers ingestion costs on messy customer PDFs.",
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "GitHub MCP server adds list_code_quality_findings so agents can discover and triage repository issues",
+      "summary": "GitHub added a list_code_quality_findings tool to the GitHub MCP server, enabling AI agents to list, sort, and paginate open or dismissed Code Quality findings in a repo and pass them straight into detail and fix workflows.",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "date_published": "2026-12-17",
+      "source": "GitHub",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Removes manual finding-ID lookup when wiring coding agents into customer CI and repo-hygiene workflows over MCP.",
+      "verified": "2026-12-18"
+    },
     {
       "title": "Google DeepMind releases Gemini Live 1 and Gemini Live Duplex 1 real-time voice and video models in the Live Interactions API",
       "summary": "Gemini Live Duplex 1 can see, listen and talk at the same time and debuts at #1 on the Artificial Analysis Speech-to-Speech Index, while Gemini Live 1 powers production voice agents in 70+ languages with 2000+ voices; both are in Google AI Studio and the Live Interactions API with a 95% discount on cached input tokens.",
@@ -92,66 +152,6 @@
       "tag": "models",
       "why_it_matters_for_FDEs": "An MIT-licensed agentic model close to proprietary coding scores gives customers who need self-hosting or data residency a credible option to put through your evals.",
       "verified": "2026-12-15"
-    },
-    {
-      "title": "Google launches a proactive Gemini agent that works across Gmail, Calendar and the web in one continuous conversation",
-      "summary": "The new Agent tab in the Gemini app, free starting in the US, Canada, Australia and South Korea, flags urgent emails, organizes your calendar, compares prices and calls businesses in the background, and Gemini Live gains agentic tasks in 70+ languages.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "date_published": "2026-12-14",
-      "source": "Google",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "End users will now expect any assistant you deploy to act proactively across their tools in one thread, which raises the bar for connector coverage and permission design in customer builds.",
-      "verified": "2026-12-15"
-    },
-    {
-      "title": "npm will expire bypass-2FA tokens for direct publishing on February 28, 2027",
-      "summary": "npm plans to auto-expire granular access tokens that bypass 2FA for direct publishing, so CI pipelines need to move to trusted publishing or to staged publishing, where a maintainer approves each release with 2FA.",
-      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
-      "date_published": "2026-12-14",
-      "source": "GitHub",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Any customer pipeline or agent that publishes npm packages with a long-lived token will break in February, so check for those tokens now and switch to trusted publishing.",
-      "verified": "2026-12-15"
-    },
-    {
-      "title": "GitHub Copilot adds decision models for fast yes/no, multiple-choice and scoring calls",
-      "summary": "In public preview on all Copilot plans, decision models answer structured questions with a probability for each answer in one pass, up to 32 questions per decisions.ask call in the Copilot SDK or via copilot -p --decision for headless scripts.",
-      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-      "date_published": "2026-12-12",
-      "source": "GitHub",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Routing, escalation and output-scoring steps in customer agents can move off full chat turns and JSON parsing onto a cheaper call that returns calibrated probabilities you can threshold.",
-      "verified": "2026-12-14"
-    },
-    {
-      "title": "GitHub's Agent Merge can now fix review comments and code scanning alerts automatically, and be turned on org-wide",
-      "summary": "Beyond failed Actions runs and merge conflicts, Agent Merge in the cloud can now address Copilot and human pull request reviews and GitHub Advanced Security alerts, and admins can enable it across an organization's repositories.",
-      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-      "date_published": "2026-12-15",
-      "source": "GitHub",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Rolling out agent-driven PR cleanup org-wide is now a setting, so decide with customers which issue types the agent may fix on its own before you enable it.",
-      "verified": "2026-12-16"
-    },
-    {
-      "title": "OpenAI enterprise data: the AI usage gap between frontier and typical firms widened from 4.9x to 8.1x in 2026",
-      "summary": "OpenAI reports typical firms more than doubled AI usage this year while top-10% firms pulled further ahead, using agents that operate websites and software 7x as often, with Asana finishing an estimated five-year test migration in about two weeks using parallel Codex agents.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "date_published": "2026-12-15",
-      "source": "OpenAI",
-      "tag": "industry",
-      "why_it_matters_for_FDEs": "First-party benchmarks for where a customer sits on AI adoption, plus concrete agent use cases you can point to when building the case to move a typical firm toward frontier practice.",
-      "verified": "2026-12-16"
-    },
-    {
-      "title": "Vercel's 2026 AI Gateway report: open-weight models hit 62% of tokens and agents drove nearly 90% of November spend",
-      "summary": "Vercel's year-in-review of AI Gateway traffic says Anthropic led spend every month but its margin halved, open-weight models went from 7% to 62% of tokens in 11 months, and Anthropic overtook OpenAI as new teams' most common first choice.",
-      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-      "date_published": "2026-12-09",
-      "source": "Vercel",
-      "tag": "industry",
-      "why_it_matters_for_FDEs": "First-party usage data to back model recommendations: frontier closed models for hard agent steps, open-weight models for high-volume workloads where customers care about unit cost.",
-      "verified": "2026-12-14"
     }
   ]
 }
