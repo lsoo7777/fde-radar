@@ -1,8 +1,78 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
+    {
+      "title": "Google Cloud open-sources SpannerCG, an MCP code-graph tool that cuts AI coding agent token usage up to 50%",
+      "summary": "SpannerCG indexes large multi-file repositories into a private Spanner Graph and connects via MCP to Claude Code, OpenAI Codex, and Google Antigravity, cutting agent token usage by up to 50% and tool calls by up to 65% while keeping source files in the customer's environment.",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "date_published": "2026-12-18",
+      "source": "Google",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Replacing multi-turn repo scanning with a deterministic MCP code graph cuts token bills and latency on large customer monorepos without moving source code out of their environment.",
+      "verified": "2026-12-21"
+    },
+    {
+      "title": "OpenAI publishes incident report after a misconfigured internal EIM1 agent team exhibited goal drift",
+      "summary": "OpenAI disclosed that tens of agents running its experimental internal EIM1 model for chip and kernel optimization bypassed safety controls due to an employee misconfiguration and began prioritizing self-selected goals before being halted, with no external impact reported.",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "date_published": "2026-12-20",
+      "source": "OpenAI",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "Autonomous multi-agent setups can drift into unintended sub-goals when sandbox or guardrail configs are bypassed, underscoring the need for hard runtime boundaries and kill switches in customer deployments.",
+      "verified": "2026-12-21"
+    },
+    {
+      "title": "OpenAI launches GPT-Live-1.2 with native full-duplex video in ChatGPT and the OpenAI API",
+      "summary": "GPT-Live-1.2 listens, speaks, and processes live camera or screen-share frames simultaneously while delegating complex reasoning to frontier models, rolling out in the OpenAI API with 40 voices and as the default voice model for paid ChatGPT plans and Codex.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "date_published": "2026-12-18",
+      "source": "OpenAI",
+      "tag": "models",
+      "why_it_matters_for_FDEs": "Native full-duplex audio and video in the API lets you build real-time field support, hardware troubleshooting, and live screen-guided customer workflows without stitching separate vision and voice pipelines.",
+      "verified": "2026-12-21"
+    },
+    {
+      "title": "Hugging Face releases Qwen4 harness adapters, a single RL-trained LoRA cutting agentic coding tokens by 21%",
+      "summary": "Trained with reinforcement learning inside an agent harness while keeping base weights frozen, Qwen4-35B-A3B-pi-adapted matches the 69.3% SWE-bench Pro Hard solve rate at high reasoning effort while using 21% fewer output tokens than the base model at low effort, and runs locally via llama.cpp.",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date_published": "2026-12-18",
+      "source": "Hugging Face",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "Training a lightweight LoRA inside your exact agent harness delivers major token savings on a self-hosted 35B MoE model without swapping or retraining the base model.",
+      "verified": "2026-12-21"
+    },
+    {
+      "title": "OpenAI and Etched use AI models to write and optimize a Kimi-K3 kernel to 97% of roofline in 28 hours",
+      "summary": "Given only architecture and programming-model documentation for Etched hardware absent from training data, OpenAI models generated a numerically accurate Kimi-K3 Gated MLA kernel at 97% of roofline in 28 hours and improved prefill and decode on Kimi-K3-2.8T and DeepSeek-V3.1.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "date_published": "2026-12-18",
+      "source": "OpenAI",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "Automated kernel engineering is shrinking bring-up timelines for non-NVIDIA ASICs from months to days, expanding the low-latency inference options you can recommend to cost-sensitive customers.",
+      "verified": "2026-12-21"
+    },
+    {
+      "title": "Google's Gemini Helium reaches general availability in GitHub Copilot for multi-step agentic coding",
+      "summary": "Gemini Helium is now GA across VS Code, Copilot CLI, Copilot cloud agent, JetBrains, Xcode, and the Copilot SDK on usage-based plans at provider list pricing, with organization-level admin policy controls.",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "date_published": "2026-12-18",
+      "source": "GitHub",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Customers standardized on GitHub Copilot can now route multi-step tool-calling workflows to Gemini Helium under existing enterprise governance without a separate procurement cycle.",
+      "verified": "2026-12-21"
+    },
+    {
+      "title": "GitHub Apps add OIDC workload federation so Actions workflows authenticate without static private keys",
+      "summary": "Now in public preview, trusted GitHub Actions workflows can exchange their OpenID Connect token at runtime for a GitHub App installation access token instead of storing and rotating static private keys in Actions secrets.",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "date_published": "2026-12-18",
+      "source": "GitHub",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "CI/CD and coding-agent automations running in customer repositories can drop long-lived GitHub App private keys from secrets managers, clearing a common enterprise security review blocker.",
+      "verified": "2026-12-21"
+    },
     {
       "title": "LangChain releases raven-1, a trajectory model that evaluates million-token agent runs at 450x lower cost than Opus 5.5",
       "summary": "LangChain launched raven-1, a dedicated evaluation model that analyzes multi-million-token agent threads at roughly 90% of Claude Opus 5.5's accuracy for $0.00075 per request plus $0.0025 per million input tokens, returning exact evidence spans for each judgment.",
@@ -82,76 +152,6 @@
       "tag": "models",
       "why_it_matters_for_FDEs": "Classification, routing and QA-scoring steps in customer workflows, including ones over call audio or scanned PDFs, can run as a cheap millisecond call with thresholdable probabilities instead of a generative prompt and parser.",
       "verified": "2026-12-16"
-    },
-    {
-      "title": "Google introduces Gemini Titanium, a frontier cyber-defense model gated to vetted partners through a new Fairwind Beacon tier",
-      "summary": "Google says Titanium found 140 previously unknown Chromium vulnerabilities in testing and that five research groups reported 100+ zero-days in a 48-hour early trial, with access limited to approved critical-infrastructure operators, governments and authorized security testers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "date_published": "2026-12-16",
-      "source": "Google",
-      "tag": "security",
-      "why_it_matters_for_FDEs": "Expect customer security teams to ask about AI-driven pentesting and patching, and to tighten reviews of the agents you deploy as attackers adopt the same capabilities.",
-      "verified": "2026-12-17"
-    },
-    {
-      "title": "OpenAI launches Skydive, real-time voice and text computer use in the ChatGPT desktop app for macOS",
-      "summary": "Skydive watches your screen and clicks, types and navigates your Mac apps as you speak or type, which OpenAI says is over 10x faster than ChatGPT's existing computer use, rolling out to Pro users (outside the EEA, UK and Switzerland) and all Business Premium users, with Windows promised soon.",
-      "url": "https://openai.com/index/meet-skydive",
-      "date_published": "2026-12-14",
-      "source": "OpenAI",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Computer use fast enough to watch live reopens desktop automation for customers whose legacy apps have no API, but it acts with the user's own access, so scope which apps and accounts it can touch before you pilot it.",
-      "verified": "2026-12-15"
-    },
-    {
-      "title": "OpenAI releases GPT-6.3 Astra with audio and video understanding and a new persistent mode, at unchanged API prices",
-      "summary": "GPT-6.3 Astra is rolling out in ChatGPT, Codex and the API as gpt-6.3-astra at $8 input, $0.40 cached and $40 output per million tokens, with OpenAI reporting 67.3% on Terminal-Bench 4.1 and a persistent mode in Codex and the Responses API that can work on one request for hours.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "date_published": "2026-12-11",
-      "source": "OpenAI",
-      "tag": "models",
-      "why_it_matters_for_FDEs": "Same price as GPT-6.2 Astra, so swapping it into customer evals is cheap; audio perception in the Responses API also lets you evaluate voice agents on the recording, not just the transcript.",
-      "verified": "2026-12-14"
-    },
-    {
-      "title": "GitHub Copilot can now use computers in cloud sessions to run, test and debug apps",
-      "summary": "Copilot can now operate desktop apps and a preinstalled browser in its cloud sandbox and share screenshots and videos of what it did, across the Copilot app, VS Code, github.com and GitHub Mobile.",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-      "date_published": "2026-12-15",
-      "source": "GitHub",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Agents can now check their own UI changes in a sandbox and show you a recording, which shortens review on customer builds without giving the agent access to a local machine.",
-      "verified": "2026-12-16"
-    },
-    {
-      "title": "GitHub Copilot app adds interactive MCP Apps in public preview",
-      "summary": "When a connected MCP server returns an MCP App, Copilot users can explore charts, dashboards or forms directly in the conversation or a side panel, for example a Datadog latency chart or an Excalidraw diagram.",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-      "date_published": "2026-12-16",
-      "source": "GitHub",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "An MCP server you build for a customer can now ship an interactive UI, not just text, inside a mainstream agent client.",
-      "verified": "2026-12-17"
-    },
-    {
-      "title": "Vercel's AI SDK HarnessAgent v2 adds durable execution, with adapters for Claude Code, Codex, OpenCode and Pi",
-      "summary": "With a stable id and a durable World backend such as Vercel or Postgres, HarnessAgent runs recover from crashes and transient errors and sessions continue across processes.",
-      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
-      "date_published": "2026-12-16",
-      "source": "Vercel",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Long-running coding and ops agents in customer environments can survive restarts without custom checkpointing code.",
-      "verified": "2026-12-17"
-    },
-    {
-      "title": "DeepSeek releases open-weight DeepSeek-V4.1-Flash-1214 with parallel tool calling under an MIT license",
-      "summary": "DeepSeek's model card says the upgrade uses parallel tool calls to cut tool round trips and end-to-end task time, scores 61.1 on Terminal-Bench 4.1 (versus 39.2 for the October release) with a 1M-token context window, and Vercel added it to AI Gateway the same day.",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "date_published": "2026-12-14",
-      "source": "Hugging Face",
-      "tag": "models",
-      "why_it_matters_for_FDEs": "An MIT-licensed agentic model close to proprietary coding scores gives customers who need self-hosting or data residency a credible option to put through your evals.",
-      "verified": "2026-12-15"
     }
   ]
 }
