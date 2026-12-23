@@ -1,6 +1,13 @@
 [
  {
   "co": "anthropic",
+  "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
+  "loc": "New York City, NY; San Francisco, CA; Seattle, WA",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
+  "status": "open"
+ },
+ {
+  "co": "anthropic",
   "title": "Forward Deployed  Engineer",
   "loc": "Tokyo, Japan",
   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
@@ -60,13 +67,6 @@
   "title": "Forward Deployed Engineer",
   "loc": "New York City, NY; San Francisco, CA; Seattle, WA",
   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
-  "status": "open"
- },
- {
-  "co": "anthropic",
-  "title": "Manager, Forward Deployed Engineering",
-  "loc": "New York City, NY",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
   "status": "open"
  },
  {

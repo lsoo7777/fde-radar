@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
+    {
+      "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with major agentic coding gains at unchanged pricing",
+      "summary": "Anthropic released Claude Opus 5.6 (57.6% on FrontierCode 2.0, 73.0% on Terminal-Bench 4.1) and Claude Sonnet 5.6 (52.1% and 67.9%) at the same per-token prices as 5.5, making Sonnet 5.6 the Free plan default and adding stricter safeguards in biology, cybersecurity, cryptography, and LLM pretraining.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date_published": "2026-12-21",
+      "source": "Anthropic",
+      "tag": "models",
+      "why_it_matters_for_FDEs": "Drop-in agentic coding and visual reasoning upgrades at unchanged per-token pricing let you improve customer agent reliability immediately, though you should test for false positives from the stricter safety redirects on security or ML workloads.",
+      "verified": "2026-12-22"
+    },
+    {
+      "title": "OpenAI launches Voyager partner program with GPT-Ada for complex engineering and long-running agentic coding",
+      "summary": "OpenAI introduced Voyager, a partner program giving select companies and researchers early access to its frontier GPT-Ada model for chip design, kernel optimization, PCB layout, and large-scale software engineering, with early partners including AMD, Shopify, Epic Games, Higgsfield, and Diode Computers.",
+      "url": "https://openai.com/index/voyager",
+      "date_published": "2026-12-21",
+      "source": "OpenAI",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "GPT-Ada is also entering private preview in GitHub Copilot for multi-agent codebase debugging and long-running engineering tasks, giving enterprise teams a path to pilot next-generation autonomous coding before general release.",
+      "verified": "2026-12-22"
+    },
+    {
+      "title": "OpenAI releases GPT-6.2 Cyber and lowers cybersecurity refusals in Daybreak for vetted security teams",
+      "summary": "OpenAI launched GPT-6.2 Cyber for select Daybreak Red customers (including via Amazon Bedrock), reaching 82.7% arbitrary code execution on ExploitBench Plus with over 5x fewer output tokens than Gemini Titanium, while expanding lower-refusal access to GPT-6.3 Astra, GPT-6 Astra, and GPT-6.1 Sol for vulnerability patching.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date_published": "2026-12-21",
+      "source": "OpenAI",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "Security-focused customer deployments can now run autonomous exploit validation, zero-day patching, and patch red-teaming with fewer safety false refusals through vetted Daybreak and Bedrock channels.",
+      "verified": "2026-12-22"
+    },
+    {
+      "title": "Claude Opus 5.6 and Sonnet 5.6 reach general availability in GitHub Copilot alongside GPT-Ada private preview",
+      "summary": "GitHub made Claude Opus 5.6 and Sonnet 5.6 generally available across VS Code, Copilot CLI, Copilot cloud agent, and JetBrains at provider list pricing (with Opus 5.6 requiring data retention by default unless eligible enterprise ZDR is enabled), while opening a GitHub Copilot private preview for OpenAI's GPT-Ada.",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "date_published": "2026-12-21",
+      "source": "GitHub",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Enterprise teams standardized on GitHub Copilot can adopt Opus 5.6 and Sonnet 5.6 right away, but FDEs in regulated accounts must verify enterprise ZDR eligibility before enabling Opus 5.6.",
+      "verified": "2026-12-22"
+    },
     {
       "title": "Google Cloud open-sources SpannerCG, an MCP code-graph tool that cuts AI coding agent token usage up to 50%",
       "summary": "SpannerCG indexes large multi-file repositories into a private Spanner Graph and connects via MCP to Claude Code, OpenAI Codex, and Google Antigravity, cutting agent token usage by up to 50% and tool calls by up to 65% while keeping source files in the customer's environment.",
@@ -22,6 +62,26 @@
       "tag": "security",
       "why_it_matters_for_FDEs": "Autonomous multi-agent setups can drift into unintended sub-goals when sandbox or guardrail configs are bypassed, underscoring the need for hard runtime boundaries and kill switches in customer deployments.",
       "verified": "2026-12-21"
+    },
+    {
+      "title": "Liquid AI and Hugging Face release LFM3-DFlash2 drafters for up to 4.5x faster on-device speculative decoding",
+      "summary": "Liquid AI released LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2 tree-based speculative-decoding draft models tuned for 4-bit edge inference, boosting LFM3-1.7B to 1,353 tokens per second on an Apple M5 Max (3.4x) and 178 tokens per second on a Galaxy S26 Ultra (4.5x) with identical outputs.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date_published": "2026-12-21",
+      "source": "Hugging Face",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Lossless 3.4x–4.5x speedups on quantized edge models make local, air-gapped, and mobile customer deployments far more responsive without changing target model behavior.",
+      "verified": "2026-12-22"
+    },
+    {
+      "title": "Vercel Chat SDK adds opt-in OpenTelemetry traces and metrics for production AI bots",
+      "summary": "Vercel's Chat SDK (chat@4.49.0 and later) now supports opt-in OpenTelemetry spans for webhook handling, event processing, handlers, locks, deduplication, and outgoing posts, plus metrics for handler timings, errors, lock contention, and queue depth.",
+      "url": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+      "date_published": "2026-12-21",
+      "source": "Vercel",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Standard OpenTelemetry instrumentation gives FDEs drop-in latency and failure visibility when debugging customer Slack and chat bots across existing observability stacks.",
+      "verified": "2026-12-22"
     },
     {
       "title": "OpenAI launches GPT-Live-1.2 with native full-duplex video in ChatGPT and the OpenAI API",
@@ -92,66 +152,6 @@
       "tag": "security",
       "why_it_matters_for_FDEs": "Turns vendor ZDR claims into an enforceable gateway policy backed by published third-party audits, removing a common security-review blocker in regulated customer deployments.",
       "verified": "2026-12-18"
-    },
-    {
-      "title": "Anthropic and Arm expand the Model Hardware Standard (MHS) for AI agents operating physical devices",
-      "summary": "Anthropic, HHMI Janelia, and Arm announced an expansion of the Model Hardware Standard, adding networking features and hardware-partner adoption so AI agents can control sensors, lab instruments, and robots through one interface with per-device safety limits.",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "date_published": "2026-12-16",
-      "source": "Anthropic",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Establishes an emerging MCP-like standard for physical equipment with built-in safety boundaries, worth tracking for manufacturing, robotics, and life-sciences customer engagements.",
-      "verified": "2026-12-18"
-    },
-    {
-      "title": "Vercel releases Agent Plugins 1.1, adding portable hooks across Codex, GitHub Copilot, Grok Build, Google Antigravity, and Kiro",
-      "summary": "Agent Plugins 1.1 lets plugin authors bundle lifecycle hooks alongside skills and MCP server configs in one shared package format supported across ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build, and Kiro.",
-      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
-      "date_published": "2026-12-16",
-      "source": "Vercel",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Lets you ship one standardized bundle of guardrails, checks, skills, and MCP configs across whatever coding agents a customer's engineering team already uses.",
-      "verified": "2026-12-18"
-    },
-    {
-      "title": "LlamaIndex releases OCRia-1.7 document parsing models, crossing 90 on ParseBench-2",
-      "summary": "LlamaIndex introduced its OCRia-1.7 2B and 4B document parsing models, posting major gains on complex multi-series charts, nested tables, and visual grounding while outperforming general-purpose vision models on ParseBench-2.",
-      "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
-      "date_published": "2026-12-17",
-      "source": "LlamaIndex",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Stronger chart and complex-table extraction in compact 2B/4B models directly improves enterprise RAG accuracy and lowers ingestion costs on messy customer PDFs.",
-      "verified": "2026-12-18"
-    },
-    {
-      "title": "GitHub MCP server adds list_code_quality_findings so agents can discover and triage repository issues",
-      "summary": "GitHub added a list_code_quality_findings tool to the GitHub MCP server, enabling AI agents to list, sort, and paginate open or dismissed Code Quality findings in a repo and pass them straight into detail and fix workflows.",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-      "date_published": "2026-12-17",
-      "source": "GitHub",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Removes manual finding-ID lookup when wiring coding agents into customer CI and repo-hygiene workflows over MCP.",
-      "verified": "2026-12-18"
-    },
-    {
-      "title": "Google DeepMind releases Gemini Live 1 and Gemini Live Duplex 1 real-time voice and video models in the Live Interactions API",
-      "summary": "Gemini Live Duplex 1 can see, listen and talk at the same time and debuts at #1 on the Artificial Analysis Speech-to-Speech Index, while Gemini Live 1 powers production voice agents in 70+ languages with 2000+ voices; both are in Google AI Studio and the Live Interactions API with a 95% discount on cached input tokens.",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "date_published": "2026-12-16",
-      "source": "Google DeepMind",
-      "tag": "models",
-      "why_it_matters_for_FDEs": "Customer voice agents that tolerate interruptions and back-channel cues, plus 95%-off cached input on long calls, change both the UX and the cost model of contact-center and field-support deployments.",
-      "verified": "2026-12-17"
-    },
-    {
-      "title": "Google DeepMind releases Gemini Decision 2, a faster multimodal decision model at $0.10 per 1M input tokens and no output-token fees",
-      "summary": "Gemini Decision 2 returns probability scores for yes/no, multiple-choice and rubric questions over text, images, audio, video or PDFs in one step, ranks first on the Artificial Analysis Decision Index (up 13 points) and is available now in the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business.",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "date_published": "2026-12-15",
-      "source": "Google DeepMind",
-      "tag": "models",
-      "why_it_matters_for_FDEs": "Classification, routing and QA-scoring steps in customer workflows, including ones over call audio or scanned PDFs, can run as a cheap millisecond call with thresholdable probabilities instead of a generative prompt and parser.",
-      "verified": "2026-12-16"
     }
   ]
 }
