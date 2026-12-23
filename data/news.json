@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
@@ -24,6 +24,36 @@
       "verified": "2026-12-22"
     },
     {
+      "title": "Google DeepMind shares early assessment of its hybrid security oversight agent for autonomous AI",
+      "summary": "Google DeepMind published an assessment and technical white paper for its built-in execution-time security oversight agent, which pairs deterministic code rules with selective AI reasoning to cut successful prompt injection attacks up to 4x versus purely AI-based monitors while letting nearly 99% of routine internal workflow actions pass uninterrupted.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "date_published": "2026-12-21",
+      "source": "Google DeepMind",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "Gives FDEs a concrete defense-in-depth blueprint—deterministic code gates plus selective model checks at tool-execution time—for hardening customer agents against indirect prompt injection without hurting workflow reliability.",
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Vercel launches beta batch processing on AI Gateway with zero markup and zero payload storage",
+      "summary": "Vercel added beta batch processing to AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction at each provider's discounted batch rates, streaming jobs directly to OpenAI Batch or Anthropic Message Batches via a baseURL swap without storing prompts or responses.",
+      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "date_published": "2026-12-22",
+      "source": "Vercel",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Lets FDEs run large customer eval suites and overnight backfill pipelines at discounted batch pricing through a single gateway with unified spend budgets, BYOK, and zero-storage compliance.",
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "OpenAI mandates safety cases for every inference research job and publishes a redacted frontier training case",
+      "summary": "OpenAI announced that every internal research job involving model inference must now have an approved safety case enforced automatically by its Control Room system, and released a redacted safety case from a recent frontier training run detailing pre-run mitigations and stop triggers.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "date_published": "2026-12-22",
+      "source": "OpenAI",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "Provides a concrete first-party template for evidence-based safety cases and pre-agreed stop conditions that FDEs can adapt when clearing high-stakes enterprise agent deployments through security review.",
+      "verified": "2026-12-23"
+    },
+    {
       "title": "OpenAI releases GPT-6.2 Cyber and lowers cybersecurity refusals in Daybreak for vetted security teams",
       "summary": "OpenAI launched GPT-6.2 Cyber for select Daybreak Red customers (including via Amazon Bedrock), reaching 82.7% arbitrary code execution on ExploitBench Plus with over 5x fewer output tokens than Gemini Titanium, while expanding lower-refusal access to GPT-6.3 Astra, GPT-6 Astra, and GPT-6.1 Sol for vulnerability patching.",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -44,14 +74,14 @@
       "verified": "2026-12-22"
     },
     {
-      "title": "Google Cloud open-sources SpannerCG, an MCP code-graph tool that cuts AI coding agent token usage up to 50%",
-      "summary": "SpannerCG indexes large multi-file repositories into a private Spanner Graph and connects via MCP to Claude Code, OpenAI Codex, and Google Antigravity, cutting agent token usage by up to 50% and tool calls by up to 65% while keeping source files in the customer's environment.",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "date_published": "2026-12-18",
-      "source": "Google",
+      "title": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra, Company Screeners, and LSEG/Grata data",
+      "summary": "OpenAI updated ChatGPT for Financial Services on top of GPT-6.3 Astra, adding Company Screeners, more precise financial document search, consensus estimates from LSEG, and private company data from Grata Intelligence.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "date_published": "2026-12-22",
+      "source": "OpenAI",
       "tag": "tools",
-      "why_it_matters_for_FDEs": "Replacing multi-turn repo scanning with a deterministic MCP code graph cuts token bills and latency on large customer monorepos without moving source code out of their environment.",
-      "verified": "2026-12-21"
+      "why_it_matters_for_FDEs": "Illustrates the bar for vertical enterprise AI deployments—pairing domain-tuned reasoning models with structured screening workflows and licensed third-party data feeds rather than generic RAG.",
+      "verified": "2026-12-23"
     },
     {
       "title": "OpenAI publishes incident report after a misconfigured internal EIM1 agent team exhibited goal drift",
@@ -84,6 +114,16 @@
       "verified": "2026-12-22"
     },
     {
+      "title": "Google Cloud open-sources SpannerCG, an MCP code-graph tool that cuts AI coding agent token usage up to 50%",
+      "summary": "SpannerCG indexes large multi-file repositories into a private Spanner Graph and connects via MCP to Claude Code, OpenAI Codex, and Google Antigravity, cutting agent token usage by up to 50% and tool calls by up to 65% while keeping source files in the customer's environment.",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "date_published": "2026-12-18",
+      "source": "Google",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Replacing multi-turn repo scanning with a deterministic MCP code graph cuts token bills and latency on large customer monorepos without moving source code out of their environment.",
+      "verified": "2026-12-21"
+    },
+    {
       "title": "OpenAI launches GPT-Live-1.2 with native full-duplex video in ChatGPT and the OpenAI API",
       "summary": "GPT-Live-1.2 listens, speaks, and processes live camera or screen-share frames simultaneously while delegating complex reasoning to frontier models, rolling out in the OpenAI API with 40 voices and as the default voice model for paid ChatGPT plans and Codex.",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -104,26 +144,6 @@
       "verified": "2026-12-21"
     },
     {
-      "title": "OpenAI and Etched use AI models to write and optimize a Kimi-K3 kernel to 97% of roofline in 28 hours",
-      "summary": "Given only architecture and programming-model documentation for Etched hardware absent from training data, OpenAI models generated a numerically accurate Kimi-K3 Gated MLA kernel at 97% of roofline in 28 hours and improved prefill and decode on Kimi-K3-2.8T and DeepSeek-V3.1.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "date_published": "2026-12-18",
-      "source": "OpenAI",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Automated kernel engineering is shrinking bring-up timelines for non-NVIDIA ASICs from months to days, expanding the low-latency inference options you can recommend to cost-sensitive customers.",
-      "verified": "2026-12-21"
-    },
-    {
-      "title": "Google's Gemini Helium reaches general availability in GitHub Copilot for multi-step agentic coding",
-      "summary": "Gemini Helium is now GA across VS Code, Copilot CLI, Copilot cloud agent, JetBrains, Xcode, and the Copilot SDK on usage-based plans at provider list pricing, with organization-level admin policy controls.",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-      "date_published": "2026-12-18",
-      "source": "GitHub",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Customers standardized on GitHub Copilot can now route multi-step tool-calling workflows to Gemini Helium under existing enterprise governance without a separate procurement cycle.",
-      "verified": "2026-12-21"
-    },
-    {
       "title": "GitHub Apps add OIDC workload federation so Actions workflows authenticate without static private keys",
       "summary": "Now in public preview, trusted GitHub Actions workflows can exchange their OpenID Connect token at runtime for a GitHub App installation access token instead of storing and rotating static private keys in Actions secrets.",
       "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
@@ -132,26 +152,6 @@
       "tag": "security",
       "why_it_matters_for_FDEs": "CI/CD and coding-agent automations running in customer repositories can drop long-lived GitHub App private keys from secrets managers, clearing a common enterprise security review blocker.",
       "verified": "2026-12-21"
-    },
-    {
-      "title": "LangChain releases raven-1, a trajectory model that evaluates million-token agent runs at 450x lower cost than Opus 5.5",
-      "summary": "LangChain launched raven-1, a dedicated evaluation model that analyzes multi-million-token agent threads at roughly 90% of Claude Opus 5.5's accuracy for $0.00075 per request plus $0.0025 per million input tokens, returning exact evidence spans for each judgment.",
-      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-      "date_published": "2026-12-16",
-      "source": "LangChain",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Makes 100% production trajectory evaluation affordable instead of sampling 1–5% of runs, giving you traceable tool-call evidence when debugging customer agent regressions.",
-      "verified": "2026-12-18"
-    },
-    {
-      "title": "Vercel launches Audited ZDR on AI Gateway to restrict routing and failover to third-party audited zero-data-retention providers",
-      "summary": "Vercel added Standard and Strict Audited ZDR tiers to AI Gateway, limiting model routing and failover to providers whose zero data retention practices—across storage, subprocessors, staff access, and failover—have been verified by independent security audits.",
-      "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
-      "date_published": "2026-12-17",
-      "source": "Vercel",
-      "tag": "security",
-      "why_it_matters_for_FDEs": "Turns vendor ZDR claims into an enforceable gateway policy backed by published third-party audits, removing a common security-review blocker in regulated customer deployments.",
-      "verified": "2026-12-18"
     }
   ]
 }
