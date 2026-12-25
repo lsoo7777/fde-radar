@@ -142,6 +142,27 @@
  {
   "co": "databricks",
   "title": "Sr. Forward Deployed Engineer",
+  "loc": "Seoul, South Korea",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8963292002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Sr. Technical Solutions Engineer",
+  "loc": "Tokyo, Japan",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8407883002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+  "loc": "New York City, New York; San Francisco, California",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8975456002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
+  "title": "Sr. Forward Deployed Engineer",
   "loc": "Toronto, Canada",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8980148002",
   "status": "open"
@@ -186,27 +207,6 @@
   "title": "Deployment Strategist",
   "loc": "London, United Kingdom",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8969713002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Forward Deployed Engineer- Montreal, CA",
-  "loc": "Montréal, Canada",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8980152002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Forward Deployed Engineer- Toronto, CA",
-  "loc": "Toronto, Canada",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8980150002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
-  "loc": "United States",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8410762002",
   "status": "open"
  },
  {
@@ -792,7 +792,7 @@
  },
  {
   "co": "baseten",
-  "title": "Forward Deployed Engineer",
+  "title": "Software Engineer - Forward Deployed Engineering",
   "loc": "London",
   "url": "https://jobs.ashbyhq.com/baseten/f4a37be3-ae24-43ba-9d98-f45e12a4a685",
   "status": "open"
@@ -820,7 +820,7 @@
  },
  {
   "co": "baseten",
-  "title": "Forward Deployed Engineer",
+  "title": "Software Engineer - Forward Deployed Engineering",
   "loc": "San Francisco",
   "url": "https://jobs.ashbyhq.com/baseten/84c1801c-1a65-49fb-aaaa-beeafd530e7e",
   "status": "open"
@@ -1068,34 +1068,6 @@
   "title": "Forward Deployed Software Engineer - US Government",
   "loc": "Norfolk, VA",
   "url": "https://jobs.lever.co/palantir/5b0f37e6-8569-4a62-9e38-c5a4edc67dcf",
-  "status": "open"
- },
- {
-  "co": "lovable",
-  "title": "Forward Deployed Engineering Lead",
-  "loc": "Stockholm",
-  "url": "https://jobs.ashbyhq.com/lovable/f8590c0f-5374-4753-839b-e5c7315a71c2",
-  "status": "open"
- },
- {
-  "co": "lovable",
-  "title": "Forward Deployed Engineering Lead",
-  "loc": "New York City",
-  "url": "https://jobs.ashbyhq.com/lovable/2bad82d6-3fd0-42a2-afbf-f1e9511057d4",
-  "status": "open"
- },
- {
-  "co": "lovable",
-  "title": "Staff Forward Deployed Engineer",
-  "loc": "New York City",
-  "url": "https://jobs.ashbyhq.com/lovable/f16a20b6-d3a2-4507-944c-86becd975766",
-  "status": "open"
- },
- {
-  "co": "lovable",
-  "title": "Forward Deployed Engineering Lead",
-  "loc": "London",
-  "url": "https://jobs.ashbyhq.com/lovable/d06e485f-237e-4495-8675-79b7ad420051",
   "status": "open"
  },
  {
