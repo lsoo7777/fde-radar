@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
@@ -12,6 +12,46 @@
       "tag": "models",
       "why_it_matters_for_FDEs": "Drop-in agentic coding and visual reasoning upgrades at unchanged per-token pricing let you improve customer agent reliability immediately, though you should test for false positives from the stricter safety redirects on security or ML workloads.",
       "verified": "2026-12-22"
+    },
+    {
+      "title": "Vercel launches cache-aware Auto Routing in public beta on AI Gateway",
+      "summary": "Vercel introduced Auto Routing (`vercel/auto`) on AI Gateway, using a `vercel/decision` model to classify requests into four difficulty tiers and route them by capability and cache-adjusted cost while preserving warm prompt caches via session affinity.",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "date_published": "2026-12-26",
+      "source": "Vercel",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Solves a common production agent cost trap where naive model switching breaks prompt caches on long-running coding or customer-support threads, while logging every routing decision for spend and quality audits.",
+      "verified": "2026-12-28"
+    },
+    {
+      "title": "Google DeepMind rolls out dedicated cryptanalysis safeguards for Gemini Carbon and Neon",
+      "summary": "Google DeepMind updated its Prohibited Use Policy and began deploying safeguards on its latest Gemini models (Carbon and Neon) to block attacks on widely used cryptographic schemes while keeping defensive post-quantum migration workflows intact.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date_published": "2026-12-27",
+      "source": "Google DeepMind",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "Enterprise security and defense teams deploying Gemini should test for tighter refusal boundaries on offensive cryptanalysis while verifying that post-quantum code migration workflows remain unaffected.",
+      "verified": "2026-12-28"
+    },
+    {
+      "title": "GitHub Secret Scanning adds Anthropic OAuth push protection and Baseten API key partner alerts",
+      "summary": "GitHub expanded secret scanning to detect Anthropic OAuth access tokens, refresh tokens, and client secrets—blocking them by default under push protection—and added Baseten as a partner to auto-report leaked Baseten API keys in public repos.",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "date_published": "2026-12-26",
+      "source": "GitHub",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "Customer engagements integrating Claude OAuth flows or Baseten inference endpoints now get out-of-the-box commit blocking and automated key-revocation alerts, closing a frequent credential-leak gap in AI app repos.",
+      "verified": "2026-12-28"
+    },
+    {
+      "title": "Moonshot AI's Kimi K3.2 Flash launches on Vercel AI Gateway with 1M context at 85%+ lower cost",
+      "summary": "Vercel added Moonshot AI's first Flash model, Kimi K3.2 Flash (`moonshotai/kimi-k3.2-flash`), to AI Gateway with a 1M-token context window priced more than 85% below Kimi K3.1 Pro for high-volume, latency-sensitive agentic workloads.",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "date_published": "2026-12-25",
+      "source": "Vercel",
+      "tag": "models",
+      "why_it_matters_for_FDEs": "Gives deployment teams a fast, low-cost 1M-context option with Zero Data Retention support for multi-step document extraction, classification, and browser-use agents where frontier-model latency and spend compound.",
+      "verified": "2026-12-28"
     },
     {
       "title": "LangChain benchmarks how 13 frontier models misbehave when given excessive agent tool access",
@@ -111,46 +151,6 @@
       "source": "OpenAI",
       "tag": "security",
       "why_it_matters_for_FDEs": "Provides a concrete first-party template for evidence-based safety cases and pre-agreed stop conditions that FDEs can adapt when clearing high-stakes enterprise agent deployments through security review.",
-      "verified": "2026-12-23"
-    },
-    {
-      "title": "Vercel Drives adds direct REST, SDK, and CLI file access without starting a Sandbox",
-      "summary": "Developers can now read, write, list, and back up files in Vercel Drives through the REST API, @vercel/drives JS SDK, vercel-drives Python SDK, or CLI without booting a sandbox container.",
-      "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
-      "date_published": "2026-12-23",
-      "source": "Vercel",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Pre-loading customer files before an agent run and pulling outputs afterward without spinning up sandbox compute cuts cold-start latency and simplifies async agent pipelines.",
-      "verified": "2026-12-24"
-    },
-    {
-      "title": "OpenAI releases GPT-6.2 Cyber and lowers cybersecurity refusals in Daybreak for vetted security teams",
-      "summary": "OpenAI launched GPT-6.2 Cyber for select Daybreak Red customers (including via Amazon Bedrock), reaching 82.7% arbitrary code execution on ExploitBench Plus with over 5x fewer output tokens than Gemini Titanium, while expanding lower-refusal access to GPT-6.3 Astra, GPT-6 Astra, and GPT-6.1 Sol for vulnerability patching.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "date_published": "2026-12-21",
-      "source": "OpenAI",
-      "tag": "security",
-      "why_it_matters_for_FDEs": "Security-focused customer deployments can now run autonomous exploit validation, zero-day patching, and patch red-teaming with fewer safety false refusals through vetted Daybreak and Bedrock channels.",
-      "verified": "2026-12-22"
-    },
-    {
-      "title": "Claude Opus 5.6 and Sonnet 5.6 reach general availability in GitHub Copilot alongside GPT-Ada private preview",
-      "summary": "GitHub made Claude Opus 5.6 and Sonnet 5.6 generally available across VS Code, Copilot CLI, Copilot cloud agent, and JetBrains at provider list pricing (with Opus 5.6 requiring data retention by default unless eligible enterprise ZDR is enabled), while opening a GitHub Copilot private preview for OpenAI's GPT-Ada.",
-      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
-      "date_published": "2026-12-21",
-      "source": "GitHub",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Enterprise teams standardized on GitHub Copilot can adopt Opus 5.6 and Sonnet 5.6 right away, but FDEs in regulated accounts must verify enterprise ZDR eligibility before enabling Opus 5.6.",
-      "verified": "2026-12-22"
-    },
-    {
-      "title": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra, Company Screeners, and LSEG/Grata data",
-      "summary": "OpenAI updated ChatGPT for Financial Services on top of GPT-6.3 Astra, adding Company Screeners, more precise financial document search, consensus estimates from LSEG, and private company data from Grata Intelligence.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "date_published": "2026-12-22",
-      "source": "OpenAI",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Illustrates the bar for vertical enterprise AI deployments—pairing domain-tuned reasoning models with structured screening workflows and licensed third-party data feeds rather than generic RAG.",
       "verified": "2026-12-23"
     }
   ]
