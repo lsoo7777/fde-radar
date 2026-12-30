@@ -1,8 +1,28 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
+    {
+      "title": "Anthropic removes undisclosed Claude Desktop device-inspection test after developer backlash",
+      "summary": "Anthropic ended and removed a December 15–27 fraud prevention test in Claude Desktop that collected hashed hardware identifiers, security settings, and VPN status from fewer than 10% of personal-plan users—including personal accounts on work laptops—while excluding Team, Enterprise, API, and terminal Claude Code users.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "date_published": "2026-12-29",
+      "source": "Anthropic",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "Even though Team, Enterprise, API, and Claude Code were excluded, personal Claude Desktop accounts on corporate laptops could be included—giving FDEs a concrete reason to enforce managed enterprise workspaces and audit desktop AI clients during customer security reviews.",
+      "verified": "2026-12-29"
+    },
+    {
+      "title": "OpenAI adds live iPhone and iPad app previews to Codex Cloud with no Xcode setup",
+      "summary": "OpenAI updated Codex Cloud on ChatGPT Plus, Pro, and Business plans so developers can build, interact with, and iterate on live iPhone and iPad app previews directly in-chat from desktop or mobile without local Xcode setup.",
+      "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "date_published": "2026-12-28",
+      "source": "OpenAI",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "Lets FDEs prototype and demo working iOS and iPadOS customer apps from a browser or phone during live discovery and deployment sessions without provisioning macOS build machines or Xcode.",
+      "verified": "2026-12-29"
+    },
     {
       "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with major agentic coding gains at unchanged pricing",
       "summary": "Anthropic released Claude Opus 5.6 (57.6% on FrontierCode 2.0, 73.0% on Terminal-Bench 4.1) and Claude Sonnet 5.6 (52.1% and 67.9%) at the same per-token prices as 5.5, making Sonnet 5.6 the Free plan default and adding stricter safeguards in biology, cybersecurity, cryptography, and LLM pretraining.",
@@ -132,26 +152,6 @@
       "tag": "tools",
       "why_it_matters_for_FDEs": "Every byte an MCP server returns consumes the agent's context window and token budget, so per-tool payload visibility lets you spot and trim bloated tool responses in customer deployments.",
       "verified": "2026-12-24"
-    },
-    {
-      "title": "Vercel launches beta batch processing on AI Gateway with zero markup and zero payload storage",
-      "summary": "Vercel added beta batch processing to AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction at each provider's discounted batch rates, streaming jobs directly to OpenAI Batch or Anthropic Message Batches via a baseURL swap without storing prompts or responses.",
-      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
-      "date_published": "2026-12-22",
-      "source": "Vercel",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Lets FDEs run large customer eval suites and overnight backfill pipelines at discounted batch pricing through a single gateway with unified spend budgets, BYOK, and zero-storage compliance.",
-      "verified": "2026-12-23"
-    },
-    {
-      "title": "OpenAI mandates safety cases for every inference research job and publishes a redacted frontier training case",
-      "summary": "OpenAI announced that every internal research job involving model inference must now have an approved safety case enforced automatically by its Control Room system, and released a redacted safety case from a recent frontier training run detailing pre-run mitigations and stop triggers.",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "date_published": "2026-12-22",
-      "source": "OpenAI",
-      "tag": "security",
-      "why_it_matters_for_FDEs": "Provides a concrete first-party template for evidence-based safety cases and pre-agreed stop conditions that FDEs can adapt when clearing high-stakes enterprise agent deployments through security review.",
-      "verified": "2026-12-23"
     }
   ]
 }
