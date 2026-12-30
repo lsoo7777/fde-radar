@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
+    {
+      "title": "Google discloses intrusion that copied code from Gemini 4 Hydrogen and Gemini 4 Carbon",
+      "summary": "Google says an attacker used a vulnerability involving an employee credential to get into a standalone cloud testing environment on December 24–25 and copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, with no signs of model tampering or access to customer, user, or training data.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "date_published": "2026-12-29",
+      "source": "Google",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "Customers will ask about this in vendor and security reviews, so FDEs should note that Google reports no customer data exposure, treat model and test environments as high-value targets protected by scoped, short-lived credentials, and track any follow-up on whether model weights were affected.",
+      "verified": "2026-12-30"
+    },
     {
       "title": "Anthropic removes undisclosed Claude Desktop device-inspection test after developer backlash",
       "summary": "Anthropic ended and removed a December 15–27 fraud prevention test in Claude Desktop that collected hashed hardware identifiers, security settings, and VPN status from fewer than 10% of personal-plan users—including personal accounts on work laptops—while excluding Team, Enterprise, API, and terminal Claude Code users.",
@@ -142,16 +152,6 @@
       "tag": "agents",
       "why_it_matters_for_FDEs": "Maps directly to the production serving failures FDEs hit after customer demos—handling restarts mid-run, weekend-long approval pauses, concurrent users, and third-party OAuth credentials without leaking secrets.",
       "verified": "2026-12-25"
-    },
-    {
-      "title": "Vercel MCP Observability adds P50, P95, and total response size tracking per tool",
-      "summary": "Vercel's MCP Observability tab now reports P50 and P95 tool call response sizes over time plus total payload size per tool alongside call volume, errors, and latency.",
-      "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
-      "date_published": "2026-12-23",
-      "source": "Vercel",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Every byte an MCP server returns consumes the agent's context window and token budget, so per-tool payload visibility lets you spot and trim bloated tool responses in customer deployments.",
-      "verified": "2026-12-24"
     }
   ]
 }
