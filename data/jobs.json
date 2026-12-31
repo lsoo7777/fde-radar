@@ -141,6 +141,13 @@
  },
  {
   "co": "databricks",
+  "title": "Manager - FDE (Forward Deployed Engineering)",
+  "loc": "Remote - India",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/9004186002",
+  "status": "open"
+ },
+ {
+  "co": "databricks",
   "title": "Sr. Forward Deployed Engineer",
   "loc": "Seoul, South Korea",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8963292002",
@@ -155,7 +162,7 @@
  },
  {
   "co": "databricks",
-  "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+  "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
   "loc": "New York City, New York; San Francisco, California",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8975456002",
   "status": "open"
@@ -200,13 +207,6 @@
   "title": "Senior Technical Program Manager, Forward Deployed Engineering",
   "loc": "London, United Kingdom",
   "url": "https://job-boards.greenhouse.io/databricks/jobs/8982643002",
-  "status": "open"
- },
- {
-  "co": "databricks",
-  "title": "Deployment Strategist",
-  "loc": "London, United Kingdom",
-  "url": "https://job-boards.greenhouse.io/databricks/jobs/8969713002",
   "status": "open"
  },
  {
