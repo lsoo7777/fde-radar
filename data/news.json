@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
@@ -24,6 +24,16 @@
       "verified": "2026-12-29"
     },
     {
+      "title": "Vercel details its post-quantum posture after US agencies' Dec 30 follow-up guidance",
+      "summary": "After ODNI, ONCD, NSA, CISA and NIST told organizations on December 30 to first retire legacy algorithms like DSA and then move off elliptic curves like P-256 and Ed25519, Vercel says its TLS 1.3 and managed runtimes already use hybrid post-quantum key exchange, its managed certificates moved to ECDSA P-384, and its OIDC tokens are migrating to ML-DSA.",
+      "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "date_published": "2026-12-30",
+      "source": "Vercel",
+      "tag": "security",
+      "why_it_matters_for_FDEs": "The federal guidance was triggered by AI's advances in cryptanalysis, so expect customer security reviews to start asking about post-quantum readiness. FDEs should inventory where their deployments rely on DSA, P-256, Ed25519 or RS256-signed tokens and ask each hosting and model vendor for its migration timeline.",
+      "verified": "2026-12-31"
+    },
+    {
       "title": "OpenAI adds live iPhone and iPad app previews to Codex Cloud with no Xcode setup",
       "summary": "OpenAI updated Codex Cloud on ChatGPT Plus, Pro, and Business plans so developers can build, interact with, and iterate on live iPhone and iPad app previews directly in-chat from desktop or mobile without local Xcode setup.",
       "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
@@ -32,6 +42,16 @@
       "tag": "tools",
       "why_it_matters_for_FDEs": "Lets FDEs prototype and demo working iOS and iPadOS customer apps from a browser or phone during live discovery and deployment sessions without provisioning macOS build machines or Xcode.",
       "verified": "2026-12-29"
+    },
+    {
+      "title": "Kimi K3.2 Flash added to Vercel AI Gateway's Audited ZDR tier",
+      "summary": "Vercel made Moonshot AI's Kimi K3.2 Flash available on AI Gateway's Audited ZDR tier, where requests route and fail over only to audited zero-data-retention providers with no fallback to non-ZDR endpoints, at $0.30 per 1M input tokens and $1.20 per 1M output tokens.",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "date_published": "2026-12-30",
+      "source": "Vercel",
+      "tag": "tools",
+      "why_it_matters_for_FDEs": "With frontier-model retention terms tightening, an audited ZDR route with no silent fallback is a practical option for customers whose contracts forbid vendors from storing prompts, as long as a cheaper fast model fits the workload.",
+      "verified": "2026-12-31"
     },
     {
       "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 with major agentic coding gains at unchanged pricing",
@@ -114,16 +134,6 @@
       "verified": "2026-12-25"
     },
     {
-      "title": "Vercel adds Z.ai's GLM 5.4 (1M context, Loop Transformer) to Token Pass with zero data retention",
-      "summary": "Vercel added Z.ai's flagship coding and agentic model GLM 5.4 (zai/glm-5.4), featuring a 1M token context window, 128K output, tool calling, and always-on reasoning, to AI Gateway and Token Pass with zero data retention enabled by default.",
-      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
-      "date_published": "2026-12-24",
-      "source": "Vercel",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Gives FDEs a zero-data-retention 1M-context coding model behind Vercel AI Gateway ($75-$150/month of included tokens on $5-$20 Token Pass plans) for benchmarking and customer prototypes without separate vendor procurement.",
-      "verified": "2026-12-25"
-    },
-    {
       "title": "OpenAI launches Voyager partner program with GPT-Ada for complex engineering and long-running agentic coding",
       "summary": "OpenAI introduced Voyager, a partner program giving select companies and researchers early access to its frontier GPT-Ada model for chip design, kernel optimization, PCB layout, and large-scale software engineering, with early partners including AMD, Shopify, Epic Games, Higgsfield, and Diode Computers.",
       "url": "https://openai.com/index/voyager",
@@ -132,16 +142,6 @@
       "tag": "agents",
       "why_it_matters_for_FDEs": "GPT-Ada is also entering private preview in GitHub Copilot for multi-agent codebase debugging and long-running engineering tasks, giving enterprise teams a path to pilot next-generation autonomous coding before general release.",
       "verified": "2026-12-22"
-    },
-    {
-      "title": "Google DeepMind shares early assessment of its hybrid security oversight agent for autonomous AI",
-      "summary": "Google DeepMind published an assessment and technical white paper for its built-in execution-time security oversight agent, which pairs deterministic code rules with selective AI reasoning to cut successful prompt injection attacks up to 4x versus purely AI-based monitors while letting nearly 99% of routine internal workflow actions pass uninterrupted.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "date_published": "2026-12-21",
-      "source": "Google DeepMind",
-      "tag": "security",
-      "why_it_matters_for_FDEs": "Gives FDEs a concrete defense-in-depth blueprint—deterministic code gates plus selective model checks at tool-execution time—for hardening customer agents against indirect prompt injection without hurting workflow reliability.",
-      "verified": "2026-12-23"
     },
     {
       "title": "LangChain publishes a seven-question engineering checklist for serving persistent agents in production",
