@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "window_days": 7,
   "drop_off_rule": "Show items published within the last 7 days. Remove any item more than 14 days after its date_published, even if fewer than 10 items remain.",
   "items": [
+    {
+      "title": "SpaceX Super Intelligence launches Grok 5 in beta with 50% off API pricing during the beta",
+      "summary": "SpaceX Super Intelligence (formerly xAI) released Grok 5 in beta as its new frontier model for coding, engineering and knowledge work, reporting an Artificial Analysis Intelligence Index score of 60 (up from 34 for Grok 4.7) and halving API prices while the beta runs.",
+      "url": "https://x.ai/news/grok-5",
+      "date_published": "2026-12-31",
+      "source": "SpaceX Super Intelligence (xAI)",
+      "tag": "lab",
+      "why_it_matters_for_FDEs": "Grok 5 now sits alongside Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon on the vendor's own agentic and knowledge-work benchmarks, so FDEs should re-run their customer evals on it and weigh the discounted beta pricing against beta-stage stability before routing production traffic.",
+      "verified": "2027-01-01"
+    },
     {
       "title": "Google discloses intrusion that copied code from Gemini 4 Hydrogen and Gemini 4 Carbon",
       "summary": "Google says an attacker used a vulnerability involving an employee credential to get into a standalone cloud testing environment on December 24–25 and copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, with no signs of model tampering or access to customer, user, or training data.",
@@ -22,6 +32,16 @@
       "tag": "security",
       "why_it_matters_for_FDEs": "Even though Team, Enterprise, API, and Claude Code were excluded, personal Claude Desktop accounts on corporate laptops could be included—giving FDEs a concrete reason to enforce managed enterprise workspaces and audit desktop AI clients during customer security reviews.",
       "verified": "2026-12-29"
+    },
+    {
+      "title": "Hugging Face ships Agentic Resource Discovery 1.0 and Banyan, an MCP-searchable catalog of 125,000+ public data variables",
+      "summary": "Hugging Face stabilized its Agentic Resource Discovery protocol at 1.0 with the Open Knowledge Format and launched Banyan, a discovery service that lets agents find variables from publishers such as the SEC, World Bank and US Census and fetch live numbers from the source.",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date_published": "2026-12-30",
+      "source": "Hugging Face",
+      "tag": "agents",
+      "why_it_matters_for_FDEs": "It gives customer agents a standard way to discover tools, skills and data at runtime instead of hardcoding them, and the same protocol works for private catalogs, so FDEs can prototype against the keyless public MCP endpoint before wiring in a customer's internal data.",
+      "verified": "2027-01-01"
     },
     {
       "title": "Vercel details its post-quantum posture after US agencies' Dec 30 follow-up guidance",
@@ -124,16 +144,6 @@
       "verified": "2026-12-24"
     },
     {
-      "title": "GitHub Copilot for JetBrains adds cron-scheduled automations, MCP elicitation, and custom proxy host exclusions",
-      "summary": "GitHub updated Copilot for JetBrains with preview cron triggers for scheduled automations, in-chat MCP elicitation forms, bidirectional remote sessions, GA assisted approvals, and 'No proxy for' exclusions for internal MCP hosts.",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-      "date_published": "2026-12-24",
-      "source": "GitHub",
-      "tag": "tools",
-      "why_it_matters_for_FDEs": "Internal proxy exclusions let Copilot connect directly to customer-hosted MCP servers behind corporate HTTP proxies, while MCP elicitation and cron triggers bring interactive approvals and scheduled agent tasks into enterprise JetBrains environments.",
-      "verified": "2026-12-25"
-    },
-    {
       "title": "OpenAI launches Voyager partner program with GPT-Ada for complex engineering and long-running agentic coding",
       "summary": "OpenAI introduced Voyager, a partner program giving select companies and researchers early access to its frontier GPT-Ada model for chip design, kernel optimization, PCB layout, and large-scale software engineering, with early partners including AMD, Shopify, Epic Games, Higgsfield, and Diode Computers.",
       "url": "https://openai.com/index/voyager",
@@ -142,16 +152,6 @@
       "tag": "agents",
       "why_it_matters_for_FDEs": "GPT-Ada is also entering private preview in GitHub Copilot for multi-agent codebase debugging and long-running engineering tasks, giving enterprise teams a path to pilot next-generation autonomous coding before general release.",
       "verified": "2026-12-22"
-    },
-    {
-      "title": "LangChain publishes a seven-question engineering checklist for serving persistent agents in production",
-      "summary": "LangChain published a pre-build architecture checklist covering multi-surface adapters, crash-safe long-running runs, multi-user isolation, asynchronous human approvals, and credential safety for production agents.",
-      "url": "https://blog.langchain.com/everything-you-need-to-take-an-agent-to-production/",
-      "date_published": "2026-12-23",
-      "source": "LangChain",
-      "tag": "agents",
-      "why_it_matters_for_FDEs": "Maps directly to the production serving failures FDEs hit after customer demos—handling restarts mid-run, weekend-long approval pauses, concurrent users, and third-party OAuth credentials without leaking secrets.",
-      "verified": "2026-12-25"
     }
   ]
 }
